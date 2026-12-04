@@ -1,16 +1,21 @@
 /* Seva Ayurveda Academy — homepage blocks */
 
 :root {
-  --green-dark: #394529;
-  --green-mid: #51623a;
-  --sage: #9aa683;
-  --sage-light: #c9cfb8;
-  --cream: #f6f1e6;
-  --cream-deep: #ece4d3;
-  --gold: #a38659;
-  --gold-light: #c1ad8d;
-  --ink: #2b2f26;
-  --white: #ffffff;
+  /* Seva palette: Therapeutic herbs */
+  --tulsi: #3e5d58;        /* main brand color: headings, bars, dark backgrounds */
+  --tulsi-60: #869997;
+  --brahmi: #a1b0a4;       /* soft supporting green */
+  --brahmi-20: #ebeeeb;
+  --shukra: #f1eadc;       /* main background */
+  --shukra-10: #faf8f4;
+  --ashwagandha: #ac7e65;  /* decorative accent, not for text */
+  --ashwagandha-20: #eee3de;
+  --bringraj: #343936;     /* body text */
+  --bringraj-20: #d1d3d2;
+  --aparajita: #0094aa;    /* pop color: buttons and calls to action only */
+  --aparajita-dark: #007d90;
+  --sesame: #d69a2d;       /* warm secondary accent */
+  --kapha: #ffffff;
 
   --font-head: "Cormorant Garamond", Georgia, serif;
   --font-body: "Nunito Sans", Helvetica, Arial, sans-serif;
@@ -27,20 +32,20 @@ body {
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.65;
-  color: var(--ink);
-  background: var(--white);
+  color: var(--bringraj);
+  background: var(--shukra);
 }
 
 img { max-width: 100%; display: block; }
 
-a { color: var(--green-mid); }
+a { color: var(--tulsi); }
 
 h1, h2, h3 {
   font-family: var(--font-head);
   font-weight: 600;
   line-height: 1.15;
   margin: 0 0 .5em;
-  color: var(--green-dark);
+  color: var(--tulsi);
 }
 h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
 h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); }
@@ -54,7 +59,7 @@ h3 { font-size: 1.6rem; }
   letter-spacing: .16em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--tulsi);
   margin-bottom: .8em;
 }
 
@@ -62,9 +67,9 @@ h3 { font-size: 1.6rem; }
   display: inline-block;
   padding: .85em 1.8em;
   border-radius: 999px;
-  border: 2px solid var(--green-dark);
-  background: var(--green-dark);
-  color: var(--white);
+  border: 2px solid var(--aparajita);
+  background: var(--aparajita);
+  color: var(--kapha);
   font-family: var(--font-body);
   font-weight: 700;
   font-size: .95rem;
@@ -73,13 +78,11 @@ h3 { font-size: 1.6rem; }
   cursor: pointer;
   transition: background .2s, color .2s, border-color .2s;
 }
-.btn:hover { background: var(--green-mid); border-color: var(--green-mid); }
-.btn--outline { background: transparent; color: var(--green-dark); }
-.btn--outline:hover { background: var(--green-dark); color: var(--white); }
-.btn--light { background: var(--white); border-color: var(--white); color: var(--green-dark); }
-.btn--light:hover { background: var(--cream); border-color: var(--cream); }
-.btn--ghost-light { background: transparent; border-color: var(--white); color: var(--white); }
-.btn--ghost-light:hover { background: var(--white); color: var(--green-dark); }
+.btn:hover { background: var(--aparajita-dark); border-color: var(--aparajita-dark); }
+.btn--outline { background: transparent; border-color: var(--tulsi); color: var(--tulsi); }
+.btn--outline:hover { background: var(--tulsi); border-color: var(--tulsi); color: var(--kapha); }
+.btn--ghost-light { background: transparent; border-color: var(--kapha); color: var(--kapha); }
+.btn--ghost-light:hover { background: var(--kapha); color: var(--tulsi); }
 
 .placeholder-label {
   font-size: .75rem;
@@ -90,19 +93,19 @@ h3 { font-size: 1.6rem; }
 
 /* ===== Block 1: Top bar ===== */
 .topbar {
-  background: var(--green-dark);
-  color: var(--cream);
+  background: var(--bringraj);
+  color: var(--shukra);
   font-size: .9rem;
   text-align: center;
   padding: .7em 24px;
 }
-.topbar a { color: var(--gold-light); font-weight: 700; margin-left: .6em; text-decoration: none; }
+.topbar a { color: var(--sesame); font-weight: 700; margin-left: .6em; text-decoration: none; }
 .topbar a:hover { text-decoration: underline; }
 
 /* ===== Block 2: Nav bar ===== */
 .nav {
-  background: var(--cream);
-  border-bottom: 1px solid var(--cream-deep);
+  background: var(--shukra-10);
+  border-bottom: 1px solid var(--bringraj-20);
   position: sticky;
   top: 0;
   z-index: 50;
@@ -124,39 +127,39 @@ h3 { font-size: 1.6rem; }
   padding: 0;
 }
 .nav__menu a {
-  color: var(--green-dark);
+  color: var(--tulsi);
   text-decoration: none;
   font-weight: 600;
   font-size: .98rem;
   letter-spacing: .02em;
 }
-.nav__menu a:hover { color: var(--gold); }
+.nav__menu a:hover { color: var(--aparajita); }
 .nav__tools { display: flex; align-items: center; gap: 14px; }
 .icon-btn {
   background: none;
   border: 0;
   padding: 6px;
   cursor: pointer;
-  color: var(--green-dark);
+  color: var(--tulsi);
   display: inline-flex;
 }
-.icon-btn:hover { color: var(--gold); }
+.icon-btn:hover { color: var(--aparajita); }
 .nav__toggle { display: none; }
 
 .search-panel {
   display: none;
-  background: var(--cream);
-  border-bottom: 1px solid var(--cream-deep);
+  background: var(--shukra-10);
+  border-bottom: 1px solid var(--bringraj-20);
   padding: 18px 0;
 }
 .search-panel.is-open { display: block; }
 .search-panel input {
   width: 100%;
   padding: .8em 1em;
-  border: 1px solid var(--sage);
+  border: 1px solid var(--brahmi);
   border-radius: 6px;
   font: inherit;
-  background: var(--white);
+  background: var(--kapha);
 }
 
 /* ===== Block 3: Hero ===== */
@@ -165,19 +168,19 @@ h3 { font-size: 1.6rem; }
   min-height: 620px;
   display: flex;
   align-items: center;
-  background: linear-gradient(120deg, var(--green-mid), var(--sage));
-  color: var(--white);
+  background: linear-gradient(120deg, var(--tulsi), var(--tulsi-60));
+  color: var(--kapha);
 }
 .hero > .wrap { width: 100%; }
 .hero__content { max-width: 640px; padding: 80px 0; }
-.hero h1 { color: var(--white); }
+.hero h1 { color: var(--kapha); }
 .hero p { font-size: 1.15rem; margin: 0 0 1.8em; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
 
 /* ===== Block 4: Newsletter ===== */
 .newsletter {
-  background: var(--cream);
+  background: var(--brahmi-20);
   padding: 48px 0;
 }
 .newsletter__inner {
@@ -193,10 +196,10 @@ h3 { font-size: 1.6rem; }
 .newsletter__form input {
   min-width: 280px;
   padding: .85em 1.2em;
-  border: 1px solid var(--sage);
+  border: 1px solid var(--brahmi);
   border-radius: 999px;
   font: inherit;
-  background: var(--white);
+  background: var(--kapha);
 }
 
 /* ===== Block 5: The school + testimonials ===== */
@@ -214,13 +217,13 @@ h3 { font-size: 1.6rem; }
   gap: 20px;
   margin: 40px 0 0;
   padding: 32px 0 0;
-  border-top: 1px solid var(--cream-deep);
+  border-top: 1px solid var(--ashwagandha);
 }
 .stat strong {
   display: block;
   font-family: var(--font-head);
   font-size: 2.6rem;
-  color: var(--green-mid);
+  color: var(--tulsi);
   line-height: 1;
 }
 .stat span { font-size: .9rem; }
@@ -232,7 +235,7 @@ h3 { font-size: 1.6rem; }
   margin-top: 80px;
 }
 .testimonial {
-  background: var(--cream);
+  background: var(--kapha);
   border-radius: 10px;
   padding: 36px 32px;
   margin: 0;
@@ -244,15 +247,15 @@ h3 { font-size: 1.6rem; }
   font-family: var(--font-head);
   font-size: 4.5rem;
   line-height: .6;
-  color: var(--gold);
+  color: var(--sesame);
   margin-bottom: 14px;
 }
 .testimonial blockquote { margin: 0 0 1.4em; font-size: 1rem; flex: 1; }
-.testimonial figcaption { font-weight: 700; color: var(--green-dark); font-size: .95rem; }
-.testimonial figcaption span { display: block; font-weight: 400; font-size: .85rem; color: var(--gold); }
+.testimonial figcaption { font-weight: 700; color: var(--tulsi); font-size: .95rem; }
+.testimonial figcaption span { display: block; font-weight: 400; font-size: .85rem; color: var(--bringraj); }
 
 /* ===== Block 6: Courses ===== */
-.courses { background: var(--cream); padding: 110px 0; }
+.courses { background: var(--brahmi-20); padding: 110px 0; }
 .courses__head { text-align: center; max-width: 680px; margin: 0 auto 56px; }
 .courses__grid {
   display: grid;
@@ -262,37 +265,37 @@ h3 { font-size: 1.6rem; }
 .course {
   display: flex;
   flex-direction: column;
-  background: var(--white);
+  background: var(--kapha);
   border-radius: 10px;
   overflow: hidden;
   text-decoration: none;
-  color: var(--ink);
+  color: var(--bringraj);
   transition: transform .2s, box-shadow .2s;
 }
-.course:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(57, 69, 41, .12); }
+.course:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(62, 93, 88, .14); }
 .course__img {
   aspect-ratio: 16 / 7;
-  background: var(--sage-light);
+  background: var(--ashwagandha-20);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--green-dark);
+  color: var(--bringraj);
 }
-.course--featured .course__img { background: var(--sage); color: var(--white); }
+.course--featured .course__img { background: var(--brahmi); color: var(--bringraj); }
 .course__body { padding: 30px 32px 34px; display: flex; flex-direction: column; flex: 1; }
 .course__body p { margin: 0 0 1.4em; flex: 1; }
-.course__link { font-weight: 700; color: var(--green-mid); }
-.course:hover .course__link { color: var(--gold); }
+.course__link { font-weight: 700; color: var(--tulsi); }
+.course:hover .course__link { color: var(--aparajita); }
 
 /* ===== Block 7: Photo + quote ===== */
 .quote-block {
   position: relative;
   padding: 140px 0;
-  background: linear-gradient(rgba(57, 69, 41, .55), rgba(57, 69, 41, .55)), var(--gold);
-  color: var(--white);
+  background: linear-gradient(rgba(62, 93, 88, .82), rgba(62, 93, 88, .82)), var(--ashwagandha);
+  color: var(--kapha);
   text-align: center;
 }
-.quote-block h2 { color: var(--white); font-size: clamp(2.2rem, 4.5vw, 3.4rem); max-width: 860px; margin: 0 auto .4em; }
+.quote-block h2 { color: var(--kapha); font-size: clamp(2.2rem, 4.5vw, 3.4rem); max-width: 860px; margin: 0 auto .4em; }
 .quote-block p { max-width: 620px; margin: 0 auto 2em; font-size: 1.1rem; }
 .quote-block .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
 
@@ -305,26 +308,26 @@ h3 { font-size: 1.6rem; }
   align-items: stretch;
 }
 .contact__img {
-  background: var(--sage-light);
+  background: var(--brahmi);
   border-radius: 10px;
   min-height: 520px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--green-dark);
+  color: var(--bringraj);
 }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .form-field { margin-bottom: 16px; }
-.form-field label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: 6px; color: var(--green-dark); }
+.form-field label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: 6px; color: var(--tulsi); }
 .form-field input,
 .form-field select,
 .form-field textarea {
   width: 100%;
   padding: .8em 1em;
-  border: 1px solid var(--sage);
+  border: 1px solid var(--brahmi);
   border-radius: 6px;
   font: inherit;
-  background: var(--white);
+  background: var(--kapha);
 }
 .form-field textarea { min-height: 140px; resize: vertical; }
 
@@ -332,8 +335,8 @@ h3 { font-size: 1.6rem; }
 .footer {
   position: relative;
   overflow: hidden;
-  background: var(--green-mid);
-  color: var(--white);
+  background: var(--tulsi);
+  color: var(--shukra);
   padding: 90px 0 36px;
 }
 .footer::before {
@@ -347,7 +350,8 @@ h3 { font-size: 1.6rem; }
   opacity: .12;
   pointer-events: none;
 }
-.footer a { color: var(--white); }
+.footer a { color: var(--shukra); }
+.footer a:hover { color: var(--sesame); }
 .footer__top {
   position: relative;
   display: grid;
@@ -357,7 +361,7 @@ h3 { font-size: 1.6rem; }
 }
 .footer__logo img { width: 230px; height: auto; }
 .footer h3 {
-  color: var(--white);
+  color: var(--sesame);
   font-family: var(--font-body);
   font-size: .8rem;
   letter-spacing: .16em;
@@ -370,8 +374,8 @@ h3 { font-size: 1.6rem; }
   gap: 12px;
 }
 .affiliation {
-  background: rgba(255, 255, 255, .92);
-  color: var(--green-dark);
+  background: var(--shukra-10);
+  color: var(--tulsi);
   border-radius: 6px;
   min-height: 72px;
   padding: 8px;
@@ -424,8 +428,8 @@ h3 { font-size: 1.6rem; }
     top: 100%;
     flex-direction: column;
     gap: 0;
-    background: var(--cream);
-    border-bottom: 1px solid var(--cream-deep);
+    background: var(--shukra-10);
+    border-bottom: 1px solid var(--bringraj-20);
     padding: 8px 0 16px;
   }
   .nav__menu.is-open { display: flex; }
