@@ -129,7 +129,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   gap: 24px;
   min-height: 96px;
 }
-.nav__logo img { height: 72px; width: auto; }
+.nav__logo img { height: 80px; width: auto; }
 .nav__menu {
   display: flex;
   align-items: center;
@@ -372,7 +372,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   gap: 48px;
   align-items: start;
 }
-.footer__logo img { width: 230px; height: auto; }
+.footer__logo img { width: 260px; height: auto; }
 .footer h3 {
   color: var(--sesame);
   font-family: var(--font-body);
