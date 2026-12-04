@@ -3,11 +3,306 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Test copy: keep search engines out until this moves to the real domain -->
   <meta name="robots" content="noindex, nofollow">
-  <title>Seva</title>
+  <title>Seva Ayurveda Academy | Bodywork Training for Massage Therapists</title>
+  <meta name="description" content="Hands-on bodywork training for licensed massage therapists. Learn traditional techniques that set you apart and bring clients back.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Seva</h1>
-  <p>New site coming soon.</p>
+
+<!-- ===== Block 1: Top bar ===== -->
+<div class="topbar">
+  Next live training: Ayurvedic Bodywork Technician, Level 2 · [Dates] · [Location]
+  <a href="#courses">Learn more &rarr;</a>
+</div>
+
+<!-- ===== Block 2: Nav bar ===== -->
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="nav__logo" href="./" aria-label="Seva Ayurveda Academy home">
+      <img src="images/seva-logo.svg" alt="Seva Ayurveda Academy">
+    </a>
+    <ul class="nav__menu" id="nav-menu">
+      <li><a href="#">Academy</a></li>
+      <li><a href="#">Wellness</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Resources</a></li>
+      <li><a href="#contact">Connect</a></li>
+    </ul>
+    <div class="nav__tools">
+      <button class="icon-btn" id="search-toggle" aria-label="Search" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn nav__toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="search-panel" id="search-panel">
+    <div class="wrap">
+      <form role="search" action="#">
+        <input type="search" placeholder="Search trainings, services and resources" aria-label="Search">
+      </form>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== Block 3: Hero ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__content">
+      <span class="eyebrow" style="color: var(--cream)">Seva Ayurveda Academy</span>
+      <h1>From Massage Therapist to Healing Partner</h1>
+      <p>Hands-on training in traditional bodywork that sets you apart, brings clients back, and is easier on your own body.</p>
+      <div class="hero__actions">
+        <a class="btn btn--light" href="#courses">Explore the Academy</a>
+        <a class="btn btn--ghost-light" href="#contact">Host a Training</a>
+      </div>
+    </div>
+  </div>
+  <span class="placeholder-label">Hero photo goes here</span>
+</section>
+
+<!-- ===== Block 4: Newsletter ===== -->
+<section class="newsletter">
+  <div class="wrap newsletter__inner">
+    <div>
+      <h2>Get training and event updates</h2>
+      <p>New dates, open spots and free workshops, straight to your inbox.</p>
+    </div>
+    <!-- Connect to Seva's email platform when it's chosen -->
+    <form class="newsletter__form" action="#">
+      <input type="email" placeholder="Your email address" aria-label="Email address" required>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Block 5: The school + testimonials ===== -->
+<section class="school">
+  <div class="wrap">
+    <div class="school__intro">
+      <div>
+        <span class="eyebrow">The Academy</span>
+        <h2>A Specialty That Changes Your Clients, and You</h2>
+      </div>
+      <div>
+        <p>Seva Ayurveda Academy trains licensed massage therapists in traditional bodywork: warm oil, herbal and marma techniques that clients seek out and come back for. It's a way to step out of one-off spa sessions and become a trusted part of someone's healing journey.</p>
+        <p>Seva has been a licensed massage therapist for more than 27 years and has specialized in this work for over 11. She teaches in small groups, with clear manuals, videos and plenty of hands-on practice, so every step makes sense before you bring it to your table. And because you practice the self-care along the way, many students find the training changes how they feel in their own bodies, too.</p>
+        <a class="btn btn--outline" href="#">About the Academy</a>
+      </div>
+    </div>
+
+    <div class="school__stats">
+      <div class="stat"><strong>27+</strong><span>years as a licensed massage therapist</span></div>
+      <div class="stat"><strong>11+</strong><span>years teaching and practicing this bodywork</span></div>
+      <div class="stat"><strong>Small</strong><span>groups, with real hands-on time</span></div>
+    </div>
+
+    <div class="testimonials">
+      <figure class="testimonial">
+        <blockquote>Her teachings were deep, well organized, and shared with so much patience and generosity. I especially loved the intimate small-group setting and the wonderful balance of theory and hands-on practice.</blockquote>
+        <figcaption>Rasa Gardner<span>Marma Head &amp; Face Rejuvenation</span></figcaption>
+      </figure>
+      <figure class="testimonial">
+        <blockquote>The material was presented in a way that was easy to understand, and very thorough. There were helpful manuals and videos to study before the in person learning sessions&hellip; I highly recommend any training with Seva as she shows up fully, has so much to offer, and is full of wisdom.</blockquote>
+        <figcaption>Megan Patten<span>Ayurvedic Bodywork Immersion, Oregon</span></figcaption>
+      </figure>
+      <figure class="testimonial">
+        <blockquote>I have also taken her Marma Therapy Course Level 1 and 2 and it is so in depth while also being easy to understand. I highly recommend for healers looking to add another modality or for self practice.</blockquote>
+        <figcaption>Trina Grimm<span>Marma Therapy, Levels 1 &amp; 2</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 6: Courses ===== -->
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="courses__head">
+      <span class="eyebrow">Ways to Train</span>
+      <h2>Find Your Path</h2>
+      <p>Learn one-on-one, trade your time for training, or join a small-group course.</p>
+    </div>
+
+    <div class="courses__grid">
+      <a class="course course--featured" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Option 01 · Paid</span>
+          <h3>One-on-One Mentorship</h3>
+          <p>Learn directly with Seva, with sessions shaped around your goals, your schedule and your practice.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+      <a class="course course--featured" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Option 02 · Work Study</span>
+          <h3>Work Study Trade</h3>
+          <p>Trade your time and help for training. Ask about current openings.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+      <a class="course" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Level 1</span>
+          <h3>Foundations of Ayurveda</h3>
+          <p>A self-paced start with manuals and videos. The groundwork for everything you'll do with your hands later on.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+      <a class="course" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Level 2</span>
+          <h3>Ayurvedic Bodywork Technician</h3>
+          <p>Four days and 32 hours in person. Learn warm oil massage, dry brushing, herbal bolus and more, step by step and hands-on.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+      <a class="course" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Specialty</span>
+          <h3>Polarity Marma Therapist</h3>
+          <p>Add gentle energy point work to your sessions, in a course that's in depth and still easy to follow.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+      <a class="course" href="#">
+        <div class="course__img"><span class="placeholder-label">Photo</span></div>
+        <div class="course__body">
+          <span class="eyebrow">Specialty</span>
+          <h3>Ayurvedic Marma Head &amp; Face Rejuvenation Training</h3>
+          <p>A small-group retreat training in calming head and face techniques your clients will book again and again.</p>
+          <span class="course__link">Learn more &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Block 7: Photo + quote ===== -->
+<section class="quote-block">
+  <div class="wrap">
+    <h2>Your Massage License Is Just the Beginning</h2>
+    <p>Step out of one-off spa sessions and into work that truly matters to the people on your table.</p>
+    <a class="btn btn--light" href="#courses">See the Trainings</a>
+  </div>
+  <span class="placeholder-label">Background photo goes here</span>
+</section>
+
+<!-- ===== Block 8: Contact ===== -->
+<section class="contact" id="contact">
+  <div class="wrap contact__inner">
+    <div class="contact__img"><span class="placeholder-label">Photo</span></div>
+    <div>
+      <span class="eyebrow">Connect</span>
+      <h2>Let's Talk</h2>
+      <p>Questions about a training, hosting one at your studio, or booking a session? Send Seva a note.</p>
+      <!-- Hook this up to a form service before launch -->
+      <form action="#">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="c-name">Name</label>
+            <input id="c-name" type="text" required>
+          </div>
+          <div class="form-field">
+            <label for="c-email">Email</label>
+            <input id="c-email" type="email" required>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="c-topic">I'm interested in</label>
+          <select id="c-topic">
+            <option>Academy trainings</option>
+            <option>Hosting a training</option>
+            <option>Booking a session</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg"></textarea>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== Block 9: Footer ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__logo">
+        <img src="images/seva-logo-gold.svg" alt="Seva Ayurveda Academy">
+      </div>
+
+      <div>
+        <h3>Approved &amp; Affiliated</h3>
+        <!-- Swap these for the real logo files -->
+        <div class="affiliations">
+          <div class="affiliation">Utah Doula Association</div>
+          <div class="affiliation">Ayurveda Union of Midwest</div>
+          <div class="affiliation">Approved Provider Badge</div>
+          <div class="affiliation">Ayurveda Association of Wisconsin</div>
+          <div class="affiliation">National Ayurvedic Medical Association</div>
+        </div>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer__links">
+          <li><a href="#">Academy</a></li>
+          <li><a href="#">Wellness</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#contact">Connect</a></li>
+        </ul>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 .9-1h2.4V2.1L14 2c-3.6 0-4.4 2.7-4.4 4.4v2.1H7.5v3.8h2.1V22H14v-9.7h3l.4-3.8H14z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2s-.2-1.5-.8-2.1c-.8-.8-1.7-.8-2.1-.9C16.2 5 12 5 12 5s-4.2 0-7.1.2c-.4.1-1.3.1-2.1.9-.6.6-.8 2.1-.8 2.1S2 9.9 2 11.6v1.6c0 1.7.2 3.4.2 3.4s.2 1.5.8 2.1c.8.8 1.8.8 2.3.9 1.7.2 6.7.2 6.7.2s4.2 0 7.1-.2c.4-.1 1.3-.1 2.1-.9.6-.6.8-2.1.8-2.1s.2-1.7.2-3.4v-1.6c0-1.7-.2-3.4-.2-3.4zM10 15V9l5.2 3L10 15z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 21H3.1V9h3.8v12zM5 7.4C3.8 7.4 2.8 6.4 2.8 5.2S3.8 3 5 3s2.2 1 2.2 2.2-1 2.2-2.2 2.2zM21.2 21h-3.8v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9.3V9h3.6v1.6h.1c.5-1 1.8-2 3.6-2 3.9 0 4.6 2.5 4.6 5.8V21z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div>&copy; 2026 Seva Ayurveda Academy · <a href="#">Terms</a> | <a href="#">Privacy</a></div>
+      <div><a href="https://www.via-maria.com" target="_blank" rel="noopener">design by Via Maria</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu and search toggles
+  (function () {
+    function toggle(btnId, targetId) {
+      var btn = document.getElementById(btnId);
+      var target = document.getElementById(targetId);
+      btn.addEventListener('click', function () {
+        var open = target.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open);
+        if (open && targetId === 'search-panel') target.querySelector('input').focus();
+      });
+    }
+    toggle('nav-toggle', 'nav-menu');
+    toggle('search-toggle', 'search-panel');
+  })();
+</script>
 </body>
 </html>
