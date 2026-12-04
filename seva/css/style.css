@@ -480,3 +480,77 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   .hero { min-height: 520px; }
   .affiliations { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ===== Homepage: Wellness promo (reuses the light green band) ===== */
+.wellness-promo__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.wellness-promo__img { background: var(--brahmi); border-radius: 10px; min-height: 460px; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.wellness-promo__list { list-style: none; padding: 0; margin: 0 0 28px; }
+.wellness-promo__list li { padding: 14px 0; border-bottom: 1px solid var(--bringraj-20); }
+.wellness-promo__list strong { display: block; font-family: var(--font-head); font-size: 1.25rem; font-weight: 600; color: var(--tulsi); }
+.wellness-promo__list span { font-size: .95rem; }
+.wellness-promo .btn { margin: 0 8px 8px 0; }
+
+/* ===== Nav: current page ===== */
+.nav__menu a[aria-current="page"] { color: var(--aparajita); }
+
+/* ===== Academy page ===== */
+.page-hero { position: relative; background: linear-gradient(120deg, var(--tulsi), var(--tulsi-60)); color: var(--kapha); padding: 110px 0 100px; }
+.page-hero h1 { color: var(--kapha); max-width: 760px; }
+.page-hero p { max-width: 620px; font-size: 1.15rem; margin: 0 0 1.8em; }
+.page-hero .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
+
+.why { padding: 100px 0 90px; }
+.why__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.why__item { background: var(--kapha); border-radius: 10px; padding: 30px 26px; border-top: 3px solid var(--ashwagandha); }
+.why__item h3 { font-size: 1.3rem; }
+.why__item p { margin: 0; font-size: .97rem; }
+
+.details { padding: 110px 0; }
+.detail { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; padding: 48px 0; border-top: 1px solid var(--bringraj-20); scroll-margin-top: 110px; }
+.detail:first-of-type { border-top: 0; }
+.detail__img { background: var(--ashwagandha-20); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.detail__body h4 { font-family: var(--font-body); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--tulsi); margin: 1.4em 0 .4em; }
+.detail__body ul { margin: 0 0 1em; padding-left: 1.2em; }
+.detail__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 24px; margin: 20px 0 28px; padding: 20px 0; border-top: 1px solid var(--bringraj-20); border-bottom: 1px solid var(--bringraj-20); }
+.detail__facts dt { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--tulsi); }
+.detail__facts dd { margin: 2px 0 0; }
+
+.schedule { background: var(--brahmi-20); padding: 110px 0; scroll-margin-top: 90px; }
+.schedule__table { background: var(--kapha); border-radius: 10px; overflow: hidden; }
+.schedule__row { display: grid; grid-template-columns: 2.2fr 1.2fr 1.2fr .8fr 150px; gap: 16px; align-items: center; padding: 18px 28px; border-top: 1px solid var(--bringraj-20); }
+.schedule__row--head { border-top: 0; background: var(--tulsi); color: var(--kapha); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
+.schedule__row .btn { padding: .65em 1.3em; font-size: .85rem; white-space: nowrap; justify-self: end; }
+.schedule__note { text-align: center; margin-top: 28px; }
+
+.host { background: var(--tulsi); color: var(--kapha); padding: 90px 0; }
+.host h2 { color: var(--kapha); }
+.host__inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+.host__inner p { max-width: 620px; margin: 0; }
+
+.academy-testimonials .testimonials { margin-top: 0; }
+
+.faqs { padding: 110px 0; scroll-margin-top: 90px; }
+.faqs__inner { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
+.faq { border-bottom: 1px solid var(--bringraj-20); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 36px 20px 0; position: relative; font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; color: var(--tulsi); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-family: var(--font-body); font-size: 1.5rem; color: var(--aparajita); }
+.faq[open] summary::after { content: "\2013"; }
+.faq p { margin: 0 0 20px; }
+
+.terms { background: var(--shukra-10); padding: 90px 0; scroll-margin-top: 90px; }
+.terms__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 24px; }
+.terms__grid h3 { font-size: 1.15rem; }
+.terms__grid p { margin: 0; font-size: .95rem; }
+
+@media (max-width: 980px) {
+  .wellness-promo__inner, .detail, .faqs__inner { grid-template-columns: 1fr; gap: 32px; }
+  .wellness-promo__img { min-height: 300px; }
+  .why__grid, .terms__grid { grid-template-columns: 1fr 1fr; }
+  .schedule__row { grid-template-columns: 1fr 1fr; }
+  .schedule__row--head { display: none; }
+  .schedule__row span:first-child { grid-column: 1 / -1; font-weight: 700; color: var(--tulsi); }
+}
+@media (max-width: 680px) {
+  .why__grid, .terms__grid { grid-template-columns: 1fr; }
+}
