@@ -375,7 +375,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   gap: 48px;
   align-items: start;
 }
-.footer__logo img { width: 260px; height: auto; }
+.footer__logo img { width: 130px; height: auto; }
 .footer h3 {
   color: var(--sesame);
   font-family: var(--font-body);
