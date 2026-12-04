@@ -431,6 +431,14 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   font-size: .85rem;
 }
 .footer__bottom a { text-decoration: none; }
+.footer__bottom { align-items: flex-end; }
+.footer__credit { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; }
+.footer__credit img { display: block; width: 140px; height: auto; opacity: .85; transition: opacity .2s; }
+.footer__credit a:hover img { opacity: 1; }
+@media (max-width: 680px) {
+  .footer__bottom { flex-direction: column-reverse; align-items: flex-start; }
+  .footer__credit { align-items: flex-start; text-align: left; }
+}
 .footer__bottom a:hover { text-decoration: underline; }
 
 /* ===== Responsive ===== */
