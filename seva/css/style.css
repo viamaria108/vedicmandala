@@ -557,3 +557,11 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 @media (max-width: 680px) {
   .why__grid, .terms__grid { grid-template-columns: 1fr; }
 }
+
+/* ===== Homepage: Oil quote ===== */
+.oil-quote { background: var(--tulsi); color: var(--shukra); padding: 100px 0; text-align: center; }
+.oil-quote__ornament { display: block; margin: 0 auto 28px; height: 54px; width: auto; }
+.oil-quote blockquote { margin: 0 auto; max-width: 820px; }
+.oil-quote p { font-family: var(--font-head); font-style: italic; font-weight: 500; font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.45; margin: 0 0 24px; }
+.oil-quote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--sesame); }
+.oil-quote__script { font-size: clamp(2.6rem, 4.5vw, 3.6rem); margin-bottom: .45em; }
