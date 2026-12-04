@@ -362,8 +362,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   height: 760px;
   right: -200px;
   top: -140px;
-  background: url("../images/mandala.svg") no-repeat center / contain;
-  opacity: .12;
+  background: url("../images/sunburst.png") no-repeat center / contain;
+  opacity: .08;
   pointer-events: none;
 }
 .footer a { color: var(--shukra); }
