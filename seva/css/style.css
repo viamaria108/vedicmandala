@@ -17,8 +17,9 @@
   --sesame: #d69a2d;       /* warm secondary accent */
   --kapha: #ffffff;
 
-  --font-head: "Cormorant Garamond", Georgia, serif;
-  --font-body: "Nunito Sans", Helvetica, Arial, sans-serif;
+  --font-head: "Lora", Georgia, serif;           /* headlines: Medium/Semibold */
+  --font-body: "Nunito", Helvetica, Arial, sans-serif; /* body: Regular, buttons/labels: Bold */
+  --font-script: "Sacramento", cursive;          /* a few words at a time, always large */
 
   --wrap: 1180px;
 }
@@ -47,9 +48,20 @@ h1, h2, h3 {
   margin: 0 0 .5em;
   color: var(--tulsi);
 }
-h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
-h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); }
-h3 { font-size: 1.6rem; }
+h1 { font-size: clamp(2.3rem, 4.6vw, 3.5rem); }
+h2 { font-size: clamp(1.9rem, 3.3vw, 2.6rem); }
+h3 { font-size: 1.45rem; font-weight: 500; }
+
+/* Sacramento script accent: short phrases only, never all caps */
+.script {
+  display: block;
+  font-family: var(--font-script);
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  line-height: 1;
+  color: var(--tulsi);
+  margin-bottom: .15em;
+}
+.script--light { color: var(--sesame); }
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 
@@ -190,7 +202,7 @@ h3 { font-size: 1.6rem; }
   gap: 32px;
   flex-wrap: wrap;
 }
-.newsletter h2 { font-size: 2rem; margin-bottom: .2em; }
+.newsletter h2 { font-size: 1.85rem; margin-bottom: .2em; }
 .newsletter p { margin: 0; }
 .newsletter__form { display: flex; gap: 10px; flex-wrap: wrap; }
 .newsletter__form input {
@@ -222,7 +234,8 @@ h3 { font-size: 1.6rem; }
 .stat strong {
   display: block;
   font-family: var(--font-head);
-  font-size: 2.6rem;
+  font-size: 2.4rem;
+  font-weight: 600;
   color: var(--tulsi);
   line-height: 1;
 }
@@ -245,7 +258,7 @@ h3 { font-size: 1.6rem; }
 .testimonial::before {
   content: "\201C";
   font-family: var(--font-head);
-  font-size: 4.5rem;
+  font-size: 4rem;
   line-height: .6;
   color: var(--sesame);
   margin-bottom: 14px;
