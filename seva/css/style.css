@@ -371,10 +371,11 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .footer__top {
   position: relative;
   display: grid;
-  grid-template-columns: 1.1fr 1.4fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr;
   gap: 48px;
   align-items: start;
 }
+.footer__logo { display: flex; justify-content: flex-end; }
 .footer__logo svg { width: 130px; height: auto; display: block; }
 .footer h3 {
   color: var(--sesame);
