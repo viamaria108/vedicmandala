@@ -694,3 +694,17 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   .contact__card { padding: 28px 22px; }
 }
 .contact--page { padding-top: 10px; }
+
+/* Leaf background on the Wellness FAQ */
+.faqs--leaf { position: relative; overflow: hidden; }
+.faqs--leaf::before {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100% - var(--wrap)) / 2 - 20px));
+  bottom: 30px;
+  width: min(36vw, 460px);
+  aspect-ratio: 1;
+  background: url("../images/leaf-cream.svg") no-repeat center / contain;
+  pointer-events: none;
+}
+.faqs--leaf > .wrap { position: relative; }
