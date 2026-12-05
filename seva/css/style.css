@@ -195,10 +195,9 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .hero .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
 
 /* ===== Free intro class ===== */
-.free-class { padding: 64px 0; }
+.free-class { padding: 64px 0; background: var(--ashwagandha); }
 .free-class__card {
   background: var(--kapha);
-  border: 1px solid var(--brahmi-20);
   border-radius: 14px;
   padding: 40px 44px;
   display: grid;
