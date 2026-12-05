@@ -635,3 +635,62 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   .about-hero__inner, .about-story__inner, .cred-grid { grid-template-columns: 1fr; gap: 36px; }
   .about-hero__photo { max-width: 420px; }
 }
+
+/* ===== Store ===== */
+.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.product { background: var(--kapha); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.product__img { background: var(--clay-tint); aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.product__body { padding: 26px 26px 28px; display: flex; flex-direction: column; flex: 1; }
+.product h3 { font-size: 1.35rem; margin-bottom: .1em; }
+.product p { font-size: .97rem; margin: 0 0 20px; flex: 1; }
+.product__foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 1px solid var(--ashwagandha); }
+.btn--small { padding: 10px 20px; font-size: .85rem; white-space: nowrap; flex-shrink: 0; }
+.services--alt .checklist li { border-color: var(--ashwagandha); }
+
+/* ===== Resources ===== */
+.resource { display: flex; flex-direction: column; }
+.resource p { flex: 1; margin-bottom: 18px; }
+.resource__link { font-weight: 700; color: var(--aparajita-dark); text-decoration: none; font-size: .95rem; }
+.resource__link:hover { text-decoration: underline; }
+.guide { background: var(--tulsi); color: var(--kapha); padding: 100px 0; scroll-margin-top: 90px; }
+.guide h2 { color: var(--kapha); }
+.guide__inner { display: grid; grid-template-columns: 4fr 7fr; gap: 64px; align-items: center; }
+.guide__img { background: var(--tulsi-60); border-radius: 10px; aspect-ratio: 3 / 4; max-width: 340px; display: flex; align-items: center; justify-content: center; color: var(--kapha); }
+.guide p { max-width: 560px; }
+.guide .newsletter__form { margin-top: 24px; }
+.articles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.article { text-decoration: none; color: inherit; display: block; }
+.article__img { background: var(--clay-tint); border-radius: 10px; aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center; color: var(--bringraj); margin-bottom: 18px; }
+.article h3 { font-size: 1.3rem; margin-top: .3em; }
+.article:hover h3 { color: var(--aparajita-dark); }
+.grads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.grad { background: var(--kapha); border-radius: 10px; padding: 30px 24px; text-align: center; }
+.grad__photo { width: 96px; height: 96px; border-radius: 50%; background: var(--clay-tint); margin: 0 auto 16px; }
+.grad h3 { font-size: 1.2rem; margin-bottom: .3em; }
+.grad p { font-size: .92rem; margin: 0 0 14px; }
+.link-list { list-style: none; padding: 0; margin: 0; }
+.link-list li { padding: 18px 0; border-bottom: 1px solid var(--ashwagandha); }
+.link-list a { font-family: var(--font-head); font-size: 1.25rem; color: var(--tulsi); text-decoration: none; display: block; }
+.link-list a:hover { color: var(--aparajita-dark); }
+.link-list span { font-size: .93rem; }
+
+/* ===== Connect ===== */
+.why__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.contact--page .contact__inner { align-items: start; }
+.contact__card { background: var(--kapha); border-radius: 10px; padding: 40px; }
+.info__list { list-style: none; padding: 0; margin: 28px 0; }
+.info__list li { padding: 14px 0; border-bottom: 1px solid var(--ashwagandha); }
+.info__list span { display: block; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--tulsi); margin-bottom: 2px; }
+.info__social a { color: var(--tulsi); font-weight: 700; text-decoration: none; }
+.info__social a:hover { color: var(--aparajita-dark); }
+
+@media (max-width: 980px) {
+  .products, .articles, .why__grid--3 { grid-template-columns: 1fr 1fr; }
+  .grads { grid-template-columns: 1fr 1fr; }
+  .guide__inner { grid-template-columns: 1fr; gap: 36px; }
+}
+@media (max-width: 680px) {
+  .products, .articles, .why__grid--3, .grads { grid-template-columns: 1fr; }
+  .contact__card { padding: 28px 22px; }
+}
+.contact--page { padding-top: 10px; }
