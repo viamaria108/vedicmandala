@@ -620,7 +620,9 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .about-hero .btn { margin: 0 8px 8px 0; }
 .about-stats { padding: 0 0 80px; }
 .about-stats .school__stats { margin-top: 0; }
-.about-story { background: var(--brahmi-20); padding: 110px 0; }
+.about-story { background: var(--tulsi); color: var(--shukra); padding: 110px 0; }
+.about-story h2 { color: var(--kapha); }
+.about-story .eyebrow { color: var(--sesame); }
 .about-story__inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; }
 .credentials { padding: 110px 0; scroll-margin-top: 90px; }
 .cred-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
