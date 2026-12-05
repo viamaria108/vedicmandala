@@ -499,7 +499,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 
 /* ===== Academy page ===== */
 .page-hero { position: relative; background: linear-gradient(120deg, var(--tulsi), var(--tulsi-60)); color: var(--kapha); padding: 110px 0 100px; }
-.page-hero h1 { color: var(--kapha); max-width: 760px; }
+.page-hero h1 { color: var(--kapha); max-width: 680px; text-wrap: balance; }
 .page-hero p { max-width: 620px; font-size: 1.15rem; margin: 0 0 1.8em; }
 .page-hero .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
 
