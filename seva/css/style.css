@@ -580,3 +580,31 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 }
 .school > .wrap { position: relative; }
 .academy-testimonials::before { display: none; }
+
+/* ===== Wellness page ===== */
+.services { padding: 110px 0; scroll-margin-top: 90px; }
+.services--alt { background: var(--brahmi-20); }
+.service-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.service-intro--flip .service-intro__img { order: 2; }
+.service-intro__img { background: var(--ashwagandha-20); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.services--alt .service-intro__img { background: var(--brahmi); }
+.services__menu-title { text-align: center; margin: 90px 0 32px; font-size: 1.9rem; }
+.treatments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.treatment { background: var(--kapha); border-radius: 10px; padding: 30px 28px; display: flex; flex-direction: column; }
+.treatment h3 { font-size: 1.35rem; margin-bottom: .1em; }
+.treatment__sk { font-family: var(--font-head); font-style: italic; color: var(--ashwagandha); margin-bottom: 12px; }
+.treatment p { margin: 0 0 18px; font-size: .97rem; flex: 1; }
+.treatment__meta { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--tulsi); }
+.services__note { text-align: center; margin-top: 28px; font-size: .9rem; }
+.services__fine { font-size: .82rem; margin-top: 18px; opacity: .8; }
+.checklist { list-style: none; padding: 0; margin: 0 0 28px; }
+.checklist li { position: relative; padding: 8px 0 8px 30px; border-bottom: 1px solid var(--bringraj-20); }
+.checklist li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: var(--sesame); }
+.host__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 980px) {
+  .service-intro { grid-template-columns: 1fr; gap: 32px; }
+  .service-intro--flip .service-intro__img { order: 0; }
+  .treatments { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) { .treatments { grid-template-columns: 1fr; } }
+.testimonials--tint { background: var(--brahmi-20); }
