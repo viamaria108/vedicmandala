@@ -412,7 +412,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .footer__links li { margin-bottom: 6px; }
 .footer__links a { text-decoration: none; }
 .footer__links a:hover { text-decoration: underline; }
-.social { display: flex; gap: 12px; }
+.social { display: flex; gap: 12px; margin-top: 22px; }
 .social a {
   width: 42px;
   height: 42px;
