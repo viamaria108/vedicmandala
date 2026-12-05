@@ -608,3 +608,28 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 }
 @media (max-width: 680px) { .treatments { grid-template-columns: 1fr; } }
 .testimonials--tint { background: var(--brahmi-20); }
+
+/* ===== About page ===== */
+.about-hero { padding: 100px 0 80px; }
+.about-hero__inner { display: grid; grid-template-columns: 5fr 7fr; gap: 72px; align-items: center; }
+.about-hero__photo img { width: 100%; height: auto; border-radius: 50% 50% 12px 12px; display: block; }
+.about-hero h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); }
+.about-hero p { font-size: 1.1rem; margin: 0 0 1.8em; }
+.about-hero .btn { margin: 0 8px 8px 0; }
+.about-stats { padding: 0 0 80px; }
+.about-stats .school__stats { margin-top: 0; }
+.about-story { background: var(--brahmi-20); padding: 110px 0; }
+.about-story__inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; }
+.credentials { padding: 110px 0; scroll-margin-top: 90px; }
+.cred-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.cred { background: var(--kapha); border-radius: 10px; padding: 34px 36px; border-top: 3px solid var(--ashwagandha); }
+.cred h3 { font-size: 1.4rem; margin-bottom: .8em; }
+.cred-list { list-style: none; padding: 0; margin: 0; }
+.cred-list li { position: relative; padding: 10px 0 10px 28px; border-bottom: 1px solid var(--bringraj-20); }
+.cred-list li:last-child { border-bottom: 0; }
+.cred-list li::before { content: ""; position: absolute; left: 4px; top: 19px; width: 9px; height: 9px; border-radius: 50%; background: var(--sesame); }
+.about-personal { background: var(--brahmi-20); padding: 100px 0; }
+@media (max-width: 980px) {
+  .about-hero__inner, .about-story__inner, .cred-grid { grid-template-columns: 1fr; gap: 36px; }
+  .about-hero__photo { max-width: 420px; }
+}
