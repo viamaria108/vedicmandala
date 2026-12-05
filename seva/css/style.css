@@ -210,8 +210,10 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .free-class__details ul { list-style: none; margin: 0 0 1.4em; padding: 0; }
 .free-class__details li { padding: .45em 0; border-bottom: 1px solid var(--brahmi-20); }
 .free-class__details li:last-child { border-bottom: 0; }
+.free-class--inset { padding: 40px; border-radius: 16px; margin-bottom: 32px; }
 @media (max-width: 780px) {
   .free-class { padding: 44px 0; }
+  .free-class--inset { padding: 18px; }
   .free-class__card { grid-template-columns: 1fr; gap: 24px; padding: 30px 24px; }
 }
 
