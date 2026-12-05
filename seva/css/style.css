@@ -565,3 +565,18 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .oil-quote p { font-family: var(--font-head); font-style: italic; font-weight: 500; font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.45; margin: 0 0 24px; }
 .oil-quote cite { font-style: normal; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--sesame); }
 .oil-quote__script { font-size: clamp(2.6rem, 4.5vw, 3.6rem); margin-bottom: .2em; }
+
+/* ===== Homepage: leaf behind The Academy block ===== */
+.school { position: relative; overflow: hidden; }
+.school::before {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100% - var(--wrap)) / 2 - 20px));
+  top: 40px;
+  width: min(36vw, 460px);
+  aspect-ratio: 1;
+  background: url("../images/leaf-cream.svg") no-repeat center / contain;
+  pointer-events: none;
+}
+.school > .wrap { position: relative; }
+.academy-testimonials::before { display: none; }
