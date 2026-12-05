@@ -10,6 +10,7 @@
   --shukra-10: #faf8f4;
   --ashwagandha: #ac7e65;  /* decorative accent, not for text */
   --ashwagandha-20: #eee3de;
+  --clay-tint: #dccab8;     /* clay mixed into cream, for photo spots */
   --bringraj: #343936;     /* body text */
   --bringraj-20: #d1d3d2;
   --aparajita: #0094aa;    /* pop color: buttons and calls to action only */
@@ -119,7 +120,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* ===== Block 2: Nav bar ===== */
 .nav {
   background: var(--shukra-10);
-  border-bottom: 1px solid var(--bringraj-20);
+  border-bottom: 1px solid var(--ashwagandha);
   position: sticky;
   top: 0;
   z-index: 50;
@@ -164,7 +165,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .search-panel {
   display: none;
   background: var(--shukra-10);
-  border-bottom: 1px solid var(--bringraj-20);
+  border-bottom: 1px solid var(--ashwagandha);
   padding: 18px 0;
 }
 .search-panel.is-open { display: block; }
@@ -291,7 +292,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .course:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(62, 93, 88, .14); }
 .course__img {
   aspect-ratio: 16 / 7;
-  background: var(--ashwagandha-20);
+  background: var(--clay-tint);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -427,7 +428,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   position: relative;
   margin-top: 64px;
   padding-top: 24px;
-  border-top: 1px solid rgba(255, 255, 255, .25);
+  border-top: 1px solid var(--ashwagandha);
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -456,7 +457,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
     flex-direction: column;
     gap: 0;
     background: var(--shukra-10);
-    border-bottom: 1px solid var(--bringraj-20);
+    border-bottom: 1px solid var(--ashwagandha);
     padding: 8px 0 16px;
   }
   .nav__menu.is-open { display: flex; }
@@ -488,7 +489,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .wellness-promo__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .wellness-promo__img { background: var(--brahmi); border-radius: 10px; min-height: 460px; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
 .wellness-promo__list { list-style: none; padding: 0; margin: 0 0 28px; }
-.wellness-promo__list li { padding: 14px 0; border-bottom: 1px solid var(--bringraj-20); }
+.wellness-promo__list li { padding: 14px 0; border-bottom: 1px solid var(--ashwagandha); }
 .wellness-promo__list strong { display: block; font-family: var(--font-head); font-size: 1.25rem; font-weight: 600; color: var(--tulsi); }
 .wellness-promo__list span { font-size: .95rem; }
 .wellness-promo .btn { margin: 0 8px 8px 0; }
@@ -509,18 +510,19 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .why__item p { margin: 0; font-size: .97rem; }
 
 .details { padding: 110px 0; }
-.detail { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; padding: 48px 0; border-top: 1px solid var(--bringraj-20); scroll-margin-top: 110px; }
+.detail { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; padding: 48px 0; border-top: 1px solid var(--ashwagandha); scroll-margin-top: 110px; }
 .detail:first-of-type { border-top: 0; }
-.detail__img { background: var(--ashwagandha-20); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.detail__img { background: var(--clay-tint); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
 .detail__body h4 { font-family: var(--font-body); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--tulsi); margin: 1.4em 0 .4em; }
 .detail__body ul { margin: 0 0 1em; padding-left: 1.2em; }
-.detail__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 24px; margin: 20px 0 28px; padding: 20px 0; border-top: 1px solid var(--bringraj-20); border-bottom: 1px solid var(--bringraj-20); }
+.detail__body li::marker { color: var(--ashwagandha); }
+.detail__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 24px; margin: 20px 0 28px; padding: 20px 0; border-top: 1px solid var(--ashwagandha); border-bottom: 1px solid var(--ashwagandha); }
 .detail__facts dt { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--tulsi); }
 .detail__facts dd { margin: 2px 0 0; }
 
 .schedule { background: var(--brahmi-20); padding: 110px 0; scroll-margin-top: 90px; }
 .schedule__table { background: var(--kapha); border-radius: 10px; overflow: hidden; }
-.schedule__row { display: grid; grid-template-columns: 2.2fr 1.2fr 1.2fr .8fr 150px; gap: 16px; align-items: center; padding: 18px 28px; border-top: 1px solid var(--bringraj-20); }
+.schedule__row { display: grid; grid-template-columns: 2.2fr 1.2fr 1.2fr .8fr 150px; gap: 16px; align-items: center; padding: 18px 28px; border-top: 1px solid var(--ashwagandha); }
 .schedule__row--head { border-top: 0; background: var(--tulsi); color: var(--kapha); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; }
 .schedule__row .btn { padding: .65em 1.3em; font-size: .85rem; white-space: nowrap; justify-self: end; }
 .schedule__note { text-align: center; margin-top: 28px; }
@@ -534,7 +536,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 
 .faqs { padding: 110px 0; scroll-margin-top: 90px; }
 .faqs__inner { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; }
-.faq { border-bottom: 1px solid var(--bringraj-20); }
+.faq { border-bottom: 1px solid var(--ashwagandha); }
 .faq summary { cursor: pointer; list-style: none; padding: 20px 36px 20px 0; position: relative; font-family: var(--font-head); font-size: 1.2rem; font-weight: 600; color: var(--tulsi); }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-family: var(--font-body); font-size: 1.5rem; color: var(--aparajita); }
@@ -586,7 +588,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .services--alt { background: var(--brahmi-20); }
 .service-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .service-intro--flip .service-intro__img { order: 2; }
-.service-intro__img { background: var(--ashwagandha-20); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
+.service-intro__img { background: var(--clay-tint); border-radius: 10px; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--bringraj); }
 .services--alt .service-intro__img { background: var(--brahmi); }
 .services__menu-title { text-align: center; margin: 90px 0 32px; font-size: 1.9rem; }
 .treatments { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -598,8 +600,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .services__note { text-align: center; margin-top: 28px; font-size: .9rem; }
 .services__fine { font-size: .82rem; margin-top: 18px; opacity: .8; }
 .checklist { list-style: none; padding: 0; margin: 0 0 28px; }
-.checklist li { position: relative; padding: 8px 0 8px 30px; border-bottom: 1px solid var(--bringraj-20); }
-.checklist li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: var(--sesame); }
+.checklist li { position: relative; padding: 8px 0 8px 30px; border-bottom: 1px solid var(--ashwagandha); }
+.checklist li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: var(--ashwagandha); }
 .host__actions { display: flex; gap: 12px; flex-wrap: wrap; }
 @media (max-width: 980px) {
   .service-intro { grid-template-columns: 1fr; gap: 32px; }
@@ -625,9 +627,9 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .cred { background: var(--kapha); border-radius: 10px; padding: 34px 36px; border-top: 3px solid var(--ashwagandha); }
 .cred h3 { font-size: 1.4rem; margin-bottom: .8em; }
 .cred-list { list-style: none; padding: 0; margin: 0; }
-.cred-list li { position: relative; padding: 10px 0 10px 28px; border-bottom: 1px solid var(--bringraj-20); }
+.cred-list li { position: relative; padding: 10px 0 10px 28px; border-bottom: 1px solid var(--ashwagandha); }
 .cred-list li:last-child { border-bottom: 0; }
-.cred-list li::before { content: ""; position: absolute; left: 4px; top: 19px; width: 9px; height: 9px; border-radius: 50%; background: var(--sesame); }
+.cred-list li::before { content: ""; position: absolute; left: 4px; top: 19px; width: 9px; height: 9px; border-radius: 50%; background: var(--ashwagandha); }
 .about-personal { background: var(--brahmi-20); padding: 100px 0; }
 @media (max-width: 980px) {
   .about-hero__inner, .about-story__inner, .cred-grid { grid-template-columns: 1fr; gap: 36px; }
