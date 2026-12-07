@@ -338,11 +338,13 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .quote-block h2 { color: var(--kapha); font-size: clamp(2.2rem, 4.5vw, 3.4rem); max-width: 860px; margin: 0 auto .4em; }
 .quote-block p { max-width: 620px; margin: 0 auto 2em; font-size: 1.1rem; }
 .quote-block .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
-.quote-block--class { padding: 120px 0; text-align: left; scroll-margin-top: 90px; }
-.quote-block--class .free-class__card { color: var(--bringraj); }
-.quote-block--class .free-class__text h2 { color: var(--tulsi); font-size: clamp(1.9rem, 3vw, 2.4rem); max-width: none; margin: 0 0 .3em; }
-.quote-block--class .free-class__text p { max-width: none; margin: 0; font-size: 1.08rem; }
-@media (max-width: 780px) { .quote-block--class { padding: 70px 0; } }
+.quote-block--class { scroll-margin-top: 90px; }
+.quote-block--class .free-class__card { margin-top: 64px; text-align: left; color: var(--bringraj); }
+.quote-block--class .free-class__card h2 { color: var(--tulsi); font-size: clamp(1.9rem, 3vw, 2.4rem); max-width: none; margin: 0 0 .3em; }
+.quote-block--class .free-class__card p { color: var(--bringraj); max-width: none; margin: 0; font-size: 1.08rem; }
+.quote-block--class .free-class__card .script { color: var(--tulsi); }
+.quote-block--class .free-class__card li, .quote-block--class .free-class__card strong { color: var(--bringraj); }
+@media (max-width: 780px) { .quote-block--class .free-class__card { margin-top: 44px; } }
 
 /* ===== Block 8: Contact ===== */
 .contact { padding: 110px 0; }
