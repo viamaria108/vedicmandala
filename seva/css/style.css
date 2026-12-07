@@ -210,10 +210,10 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .free-class__details ul { list-style: none; margin: 0 0 1.4em; padding: 0; }
 .free-class__details li { padding: .45em 0; border-bottom: 1px solid var(--brahmi-20); }
 .free-class__details li:last-child { border-bottom: 0; }
-.free-class--inset { padding: 40px; border-radius: 16px; margin-bottom: 32px; }
+.free-class--inset { padding: 0; background: none; border-radius: 0; margin-bottom: 32px; }
 @media (max-width: 780px) {
   .free-class { padding: 44px 0; }
-  .free-class--inset { padding: 18px; }
+  .free-class--inset { padding: 0; }
   .free-class__card { grid-template-columns: 1fr; gap: 24px; padding: 30px 24px; }
 }
 
@@ -338,6 +338,11 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .quote-block h2 { color: var(--kapha); font-size: clamp(2.2rem, 4.5vw, 3.4rem); max-width: 860px; margin: 0 auto .4em; }
 .quote-block p { max-width: 620px; margin: 0 auto 2em; font-size: 1.1rem; }
 .quote-block .placeholder-label { position: absolute; right: 24px; bottom: 18px; }
+.quote-block--class { padding: 120px 0; text-align: left; scroll-margin-top: 90px; }
+.quote-block--class .free-class__card { color: var(--bringraj); }
+.quote-block--class .free-class__text h2 { color: var(--tulsi); font-size: clamp(1.9rem, 3vw, 2.4rem); max-width: none; margin: 0 0 .3em; }
+.quote-block--class .free-class__text p { max-width: none; margin: 0; font-size: 1.08rem; }
+@media (max-width: 780px) { .quote-block--class { padding: 70px 0; } }
 
 /* ===== Block 8: Contact ===== */
 .contact { padding: 110px 0; }
