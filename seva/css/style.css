@@ -848,17 +848,32 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .page-hero--store {
   background:
     linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 34%, rgba(62, 93, 88, .88) 46%, rgba(62, 93, 88, .2) 62%, rgba(62, 93, 88, 0) 76%),
-    url("../images/hero-store-bolus.jpg") right center / auto 100% no-repeat,
+    url("../images/hero-store-booth.jpg") right center / auto 100% no-repeat,
     var(--tulsi);
 }
 @media (max-width: 900px) {
   .page-hero--store {
     background:
       linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
-      url("../images/hero-store-bolus.jpg") 70% center / cover no-repeat;
+      url("../images/hero-store-booth.jpg") 70% center / cover no-repeat;
   }
 }
 
 /* Connect cards: small icons */
 .card-icon { width: 76px; height: 76px; border-radius: 50%; background: var(--shukra); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
 .card-icon img { width: 50px; height: 50px; display: block; }
+
+/* Connect hero photo */
+.page-hero--connect {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 34%, rgba(62, 93, 88, .88) 46%, rgba(62, 93, 88, .2) 62%, rgba(62, 93, 88, 0) 76%),
+    url("../images/hero-store-bolus.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+}
+@media (max-width: 900px) {
+  .page-hero--connect {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
+      url("../images/hero-store-bolus.jpg") 70% center / cover no-repeat;
+  }
+}
