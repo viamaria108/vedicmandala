@@ -877,3 +877,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
       url("../images/hero-store-bolus.jpg") 70% center / cover no-repeat;
   }
 }
+
+/* Full-width photo band */
+.photo-band { height: 560px; overflow: hidden; }
+.photo-band img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 28%; display: block; }
+@media (max-width: 900px) { .photo-band { height: 320px; } .photo-band img { object-position: 22% 25%; } }
