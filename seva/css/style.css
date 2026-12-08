@@ -801,3 +801,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
       url("../images/hero-heart-basti.jpg") 78% center / cover no-repeat;
   }
 }
+
+/* Let's Talk photo */
+.contact__img { position: relative; overflow: hidden; }
+.contact__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 22% 30%; display: block; }
