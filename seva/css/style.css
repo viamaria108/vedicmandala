@@ -813,3 +813,18 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* Photos in service sections */
 .service-intro__img:not(.service-intro__img--card) { position: relative; overflow: hidden; }
 .service-intro__img:not(.service-intro__img--card) img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Academy hero photo */
+.page-hero--academy {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 32%, rgba(62, 93, 88, .88) 46%, rgba(62, 93, 88, .25) 66%, rgba(62, 93, 88, 0) 82%),
+    url("../images/hero-academy-bodywork.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+}
+@media (max-width: 900px) {
+  .page-hero--academy {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
+      url("../images/hero-academy-bodywork.jpg") 65% center / cover no-repeat;
+  }
+}
