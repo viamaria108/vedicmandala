@@ -828,3 +828,18 @@ h3 { font-size: 1.45rem; font-weight: 500; }
       url("../images/hero-academy-bodywork.jpg") 65% center / cover no-repeat;
   }
 }
+
+/* Resources hero photo */
+.page-hero--resources {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 34%, rgba(62, 93, 88, .88) 48%, rgba(62, 93, 88, .25) 68%, rgba(62, 93, 88, 0) 84%),
+    url("../images/hero-resources-practice.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+}
+@media (max-width: 900px) {
+  .page-hero--resources {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
+      url("../images/hero-resources-practice.jpg") 70% center / cover no-repeat;
+  }
+}
