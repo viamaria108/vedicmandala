@@ -892,3 +892,18 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .photo-pair__item { margin: 0; aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; }
 .photo-pair__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 900px) { .photo-pair { padding: 48px 0 0; } .photo-pair + .credentials { padding-top: 48px; } .photo-pair__grid { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Wellness hero photo */
+.page-hero--wellness {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 34%, rgba(62, 93, 88, .88) 46%, rgba(62, 93, 88, .2) 62%, rgba(62, 93, 88, 0) 76%),
+    url("../images/hero-wellness-massage.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+}
+@media (max-width: 900px) {
+  .page-hero--wellness {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
+      url("../images/hero-wellness-massage.jpg") 62% center / cover no-repeat;
+  }
+}
