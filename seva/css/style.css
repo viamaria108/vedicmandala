@@ -785,3 +785,19 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .course--featured .course__icon { background: var(--shukra); }
 .course__icon img { width: 50px; height: 50px; display: block; }
 .course__icon + .course__body { padding-top: 20px; }
+
+/* Home hero photo: heart basti */
+.hero--photo {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 30%, rgba(62, 93, 88, .85) 45%, rgba(62, 93, 88, .2) 65%, rgba(62, 93, 88, 0) 80%),
+    url("../images/hero-heart-basti.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+  min-height: 660px;
+}
+@media (max-width: 900px) {
+  .hero--photo {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .92) 0%, rgba(62, 93, 88, .78) 55%, rgba(62, 93, 88, .35) 100%),
+      url("../images/hero-heart-basti.jpg") 78% center / cover no-repeat;
+  }
+}
