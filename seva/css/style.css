@@ -884,3 +884,10 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 @media (max-width: 900px) { .photo-band { height: 320px; } .photo-band img { object-position: 0% 30%; } }
 .photo-band--academy img { object-position: 30% 28%; }
 @media (max-width: 900px) { .photo-band--academy img { object-position: 22% 25%; } }
+
+/* About: two photos side by side */
+.photo-pair { padding: 100px 0; }
+.photo-pair__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.photo-pair__item { margin: 0; aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; }
+.photo-pair__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 900px) { .photo-pair { padding: 60px 0; } .photo-pair__grid { grid-template-columns: 1fr; gap: 24px; } }
