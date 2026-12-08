@@ -809,3 +809,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* Wellness promo photo */
 .wellness-promo__img { position: relative; overflow: hidden; }
 .wellness-promo__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 40%; display: block; }
+
+/* Photos in service sections */
+.service-intro__img:not(.service-intro__img--card) { position: relative; overflow: hidden; }
+.service-intro__img:not(.service-intro__img--card) img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
