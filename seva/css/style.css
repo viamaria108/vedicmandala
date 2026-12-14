@@ -937,3 +937,29 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .pkg-list li { padding: 8px 0 8px 22px; position: relative; border-bottom: 1px solid var(--ashwagandha-20); }
 .pkg-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--ashwagandha); font-weight: 700; }
 .pkg-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 44px; }
+
+/* Blog */
+.article__link { text-decoration: none; color: inherit; display: block; }
+.article__link:hover h3 { color: var(--aparajita-dark); }
+.article__img { position: relative; overflow: hidden; }
+.article__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.article__more { display: inline-block; margin-top: .6em; font-weight: 700; color: var(--tulsi); font-size: .92rem; }
+.articles--5 { grid-template-columns: repeat(5, 1fr); gap: 22px; }
+.articles--5 .article h3 { font-size: 1.08rem; }
+.articles__cta { text-align: center; margin-top: 48px; }
+.library__jump a { color: var(--kapha); font-weight: 700; }
+.post__crumbs { font-size: .92rem; margin-bottom: 1.6em; }
+.post__crumbs a { color: var(--tulsi); font-weight: 700; }
+.post__crumbs span { opacity: .5; margin: 0 .3em; }
+.post__hero { width: 100%; height: auto; border-radius: 10px; display: block; margin-bottom: 2em; }
+.post__body img { display: block; max-width: 100%; height: auto; border-radius: 10px; margin: 1.2em 0; }
+.post__body p img { max-width: 360px; width: 100%; }
+.post__body h2 { font-size: 1.55rem; margin: 1.6em 0 .5em; }
+.post__body h3, .post__body h4 { font-size: 1.25rem; margin: 1.4em 0 .4em; }
+.post__body ul, .post__body ol { padding-left: 1.2em; margin: 0 0 1.2em; }
+.post__body li { margin-bottom: .4em; }
+.post__body li::marker { color: var(--ashwagandha); }
+@media (max-width: 1080px) { .articles--5 { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 780px) { .articles--5 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .articles--5 { grid-template-columns: 1fr; } }
+.post__body h2, .post__body h3, .post__body h4 { font-family: var(--font-head); color: var(--tulsi); font-weight: 600; font-size: 1.4rem; margin: 1.6em 0 .5em; }
