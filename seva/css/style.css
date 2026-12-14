@@ -918,7 +918,9 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 #host-request .contact__card h3 { margin-top: 0; }
 @media (max-width: 980px) { .courses__grid--3 { grid-template-columns: 1fr; } }
 #host, #host-programs, #host-testimonials, #host-request { scroll-margin-top: 90px; }
-#host { background: var(--shukra); }
+#host { background: var(--tulsi); color: var(--kapha); }
+#host h2, #host p { color: var(--kapha); }
+#host .eyebrow { color: var(--kapha); opacity: .85; }
 #host { padding: 80px 0 70px; }
 #host-programs { padding-top: 70px; }
 .host-videos .courses__head p { color: var(--kapha); }
