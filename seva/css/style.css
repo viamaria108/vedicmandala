@@ -927,3 +927,6 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .host-videos__more { text-align: center; margin: 28px 0 0; font-weight: 700; }
 .host-videos p { margin-left: auto; margin-right: auto; }
 .host-videos__more { max-width: none; }
+.checklist-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-bottom: 1.4em; }
+.checklist-pair .checklist { margin: 0; }
+@media (max-width: 680px) { .checklist-pair { grid-template-columns: 1fr; } }
