@@ -907,3 +907,14 @@ h3 { font-size: 1.45rem; font-weight: 500; }
       url("../images/hero-wellness-massage.jpg") 62% center / cover no-repeat;
   }
 }
+
+/* Host a Training (Connect page) */
+.courses__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.courses__grid--3 .course:hover { transform: none; box-shadow: none; }
+.guide__img img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px; }
+#host-instructor .eyebrow { color: var(--kapha); opacity: .85; }
+#host-instructor a { color: var(--kapha); }
+#host-request .checklist { margin: 0 0 1.4em; }
+#host-request .contact__card h3 { margin-top: 0; }
+@media (max-width: 980px) { .courses__grid--3 { grid-template-columns: 1fr; } }
+#host, #host-programs, #host-instructor, #host-request { scroll-margin-top: 90px; }
