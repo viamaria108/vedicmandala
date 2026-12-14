@@ -918,3 +918,4 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 #host-request .contact__card h3 { margin-top: 0; }
 @media (max-width: 980px) { .courses__grid--3 { grid-template-columns: 1fr; } }
 #host, #host-programs, #host-instructor, #host-request { scroll-margin-top: 90px; }
+#host { background: var(--shukra); }
