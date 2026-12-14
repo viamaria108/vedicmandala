@@ -965,3 +965,18 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .post__body h2, .post__body h3, .post__body h4 { font-family: var(--font-head); color: var(--tulsi); font-weight: 600; font-size: 1.4rem; margin: 1.6em 0 .5em; }
 .free-class__videos { margin-top: 1.2em; padding-top: 1.2em; border-top: 1px solid var(--brahmi-20); }
 .free-class__videos .resource__link { display: inline-block; margin-top: .4em; }
+
+/* Library hero photo */
+.page-hero--library {
+  background:
+    linear-gradient(90deg, var(--tulsi) 0%, var(--tulsi) 34%, rgba(62, 93, 88, .88) 48%, rgba(62, 93, 88, .25) 68%, rgba(62, 93, 88, 0) 84%),
+    url("../images/hero-library-reading.jpg") right center / auto 100% no-repeat,
+    var(--tulsi);
+}
+@media (max-width: 900px) {
+  .page-hero--library {
+    background:
+      linear-gradient(0deg, rgba(62, 93, 88, .94) 0%, rgba(62, 93, 88, .82) 60%, rgba(62, 93, 88, .45) 100%),
+      url("../images/hero-library-reading.jpg") 70% center / cover no-repeat;
+  }
+}
