@@ -980,3 +980,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
       url("../images/hero-library-reading.jpg") 70% center / cover no-repeat;
   }
 }
+/* Homepage wellness promo: photo top lines up with the headline */
+.wellness-promo__inner { align-items: stretch; }
+.wellness-promo__img { margin-top: 31px; }
+@media (max-width: 980px) { .wellness-promo__img { margin-top: 0; } }
