@@ -930,3 +930,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .checklist-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-bottom: 1.4em; }
 .checklist-pair .checklist { margin: 0; }
 @media (max-width: 680px) { .checklist-pair { grid-template-columns: 1fr; } }
+#consult-testimonials { background: var(--ashwagandha-20); padding: 90px 0 80px; }
+.pkg-list { list-style: none; padding: 0; margin: 0 0 1.4em; flex: 1; }
+.pkg-list li { padding: 8px 0 8px 22px; position: relative; border-bottom: 1px solid var(--ashwagandha-20); }
+.pkg-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--ashwagandha); font-weight: 700; }
+.pkg-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 44px; }
