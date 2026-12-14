@@ -987,3 +987,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .wellness-promo__services { margin-top: 64px; }
 .why__grid--2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 680px) { .why__grid--2 { grid-template-columns: 1fr; } }
+/* Wellness: postpartum and counseling photos line up with their headlines */
+#postpartum .service-intro, #consultations .service-intro { align-items: start; }
+#consultations .service-intro__img { margin-top: 31px; }
+@media (max-width: 980px) { #consultations .service-intro__img { margin-top: 0; } }
