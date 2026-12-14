@@ -991,3 +991,5 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 #postpartum .service-intro, #consultations .service-intro { align-items: start; }
 #consultations .service-intro__img { margin-top: 31px; }
 @media (max-width: 980px) { #consultations .service-intro__img { margin-top: 0; } }
+.about-hero__name { font-size: 1rem !important; margin: 0 0 .6em !important; color: var(--tulsi); letter-spacing: .02em; }
+.about-story__quote { font-family: var(--font-head); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--shukra); margin-top: 1.2em; }
