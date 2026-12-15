@@ -1082,3 +1082,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* About: books and Off the Table on different colors, with less space between */
 #books { padding-bottom: 80px; }
 .about-personal { background: var(--shukra); padding: 80px 0 90px; }
+
+/* About: mission on lighter cream, so it doesn't run into the dark green footer */
+.about-mission { background: var(--shukra-10); color: var(--tulsi); padding: 90px 0; }
+.about-mission .script--light { color: var(--tulsi); }
