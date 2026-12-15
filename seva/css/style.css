@@ -995,5 +995,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .about-story__quote { font-family: var(--font-head); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--shukra); margin-top: 1.2em; }
 .product .pkg-list { margin-top: .8em; }
 
-/* Homepage: email strip sits between the free class and Wellness, so it goes cream to stay distinct */
-.quote-block + .newsletter { background: var(--shukra); }
+/* Homepage: testimonials on pale green, then the email strip on cream, so each section stays distinct */
+.home-testimonials { background: var(--brahmi-20); padding: 90px 0; }
+.home-testimonials .testimonials { margin-top: 0; }
+.home-testimonials + .newsletter { background: var(--shukra); }
