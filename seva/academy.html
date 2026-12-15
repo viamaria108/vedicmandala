@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261215g">
+  <link rel="stylesheet" href="css/style.css?v=20261215h">
 </head>
 <body>
 
@@ -178,35 +178,14 @@
   </div>
 </section>
 
-<!-- ===== Academy: Course details ===== -->
-<section class="details">
+<!-- ===== Academy: Our trainings ===== -->
+<section class="details" id="trainings">
   <div class="wrap">
     <div class="courses__head">
-      <h2>What Each Training Includes</h2>
+      <h2>Our Trainings</h2>
     </div>
-      <article class="detail" id="mentorship">
-        <div class="detail__img"><img src="images/mentorship-one-on-one.jpg" alt="Seva guiding a student's hands during a one-on-one bodywork session" width="1200" height="898" loading="lazy" style="object-position:center 25%"></div>
-        <div class="detail__body">
-          <span class="eyebrow">Paid</span>
-          <h3>One-on-One Mentorship</h3>
-          <p>Learn one-on-one with us, with sessions shaped around your goals, your schedule and your practice. A good fit if you want focused attention or can't make a group date.</p>
-          
-          <dl class="detail__facts"><div><dt>Format</dt><dd>One-on-one, [in person / online]</dd></div><div><dt>Length</dt><dd>[Number of sessions]</dd></div><div><dt>Tuition</dt><dd>[Price]</dd></div></dl>
-          <a class="btn" href="#schedule">See Dates</a>
-        </div>
-      </article>
-      <article class="detail" id="work-study">
-        <div class="detail__img"><img src="images/work-study-training.jpg" alt="Seva guiding a student through a head and neck technique on a client" width="1200" height="898" loading="lazy" style="object-position:center 25%"></div>
-        <div class="detail__body">
-          <span class="eyebrow">Work Study</span>
-          <h3>Work Study Trade</h3>
-          <p>Trade your time and help for training. Work study spots are limited and open up around each training.</p>
-          
-          <dl class="detail__facts"><div><dt>How it works</dt><dd>[What students help with]</dd></div><div><dt>Spots</dt><dd>[Number per training]</dd></div><div><dt>To apply</dt><dd>[How to apply]</dd></div></dl>
-          <a class="btn" href="#schedule">See Dates</a>
-        </div>
-      </article>
-      <article class="detail" id="level-1">
+    <div class="details__grid">
+      <article class="detail detail--card" id="level-1">
         <div class="detail__img"><img src="images/foundations-online.jpg" alt="A student at her laptop following a live online class about herbs" width="1200" height="898" loading="lazy" style="object-position:center 40%"></div>
         <div class="detail__body">
           <span class="eyebrow">Level 1</span>
@@ -217,7 +196,7 @@
           <a class="btn" href="#schedule">See Dates</a>
         </div>
       </article>
-      <article class="detail" id="level-2">
+      <article class="detail detail--card" id="level-2">
         <div class="detail__img"><img src="images/ayurvedic-bodywork.jpg" alt="Seva teaching hands-on bodywork to massage therapists in a workshop" width="1200" height="898" loading="lazy" style="object-position:center 30%"></div>
         <div class="detail__body">
           <span class="eyebrow">Level 2</span>
@@ -228,7 +207,7 @@
           <a class="btn" href="#schedule">See Dates</a>
         </div>
       </article>
-      <article class="detail" id="polarity-marma">
+      <article class="detail detail--card" id="polarity-marma">
         <div class="detail__img"><img src="images/polarity-marma.jpg" alt="Two practitioners placing colored dots on marma points along a client's chest" width="1200" height="898" loading="lazy" style="object-position:center 40%"></div>
         <div class="detail__body">
           <h3>Polarity Marma Therapist</h3>
@@ -238,7 +217,7 @@
           <a class="btn" href="#schedule">See Dates</a>
         </div>
       </article>
-      <article class="detail" id="head-face">
+      <article class="detail detail--card" id="head-face">
         <div class="detail__img"><img src="images/marma-therapy.jpg" alt="Hands pressing a marma point on the forehead of a relaxed client" width="1200" height="898" loading="lazy" style="object-position:center 40%"></div>
         <div class="detail__body">
           <h3>Ayurvedic Marma Head &amp; Face Rejuvenation Training</h3>
@@ -248,6 +227,40 @@
           <a class="btn" href="#schedule">See Dates</a>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Academy: Work study + mentorship (two separate options) ===== -->
+<section class="details details--more" id="more-ways">
+  <div class="wrap">
+    <div class="courses__head">
+      <h2>More Ways to Learn</h2>
+    </div>
+    <div class="details__grid">
+      <article class="detail detail--card" id="work-study">
+        <div class="detail__img"><img src="images/work-study-training.jpg" alt="Seva guiding a student through a head and neck technique on a client" width="1200" height="898" loading="lazy" style="object-position:center 25%"></div>
+        <div class="detail__body">
+          <span class="eyebrow">Work Study</span>
+          <h3>Work Study Trade</h3>
+          <p>Trade your time and help for training. Work study spots are limited and open up around each training.</p>
+          
+          <dl class="detail__facts"><div><dt>How it works</dt><dd>[What students help with]</dd></div><div><dt>Spots</dt><dd>[Number per training]</dd></div><div><dt>To apply</dt><dd>[How to apply]</dd></div></dl>
+          <a class="btn" href="#schedule">See Dates</a>
+        </div>
+      </article>
+      <article class="detail detail--card" id="mentorship">
+        <div class="detail__img"><img src="images/mentorship-one-on-one.jpg" alt="Seva guiding a student's hands during a one-on-one bodywork session" width="1200" height="898" loading="lazy" style="object-position:center 25%"></div>
+        <div class="detail__body">
+          <span class="eyebrow">Paid</span>
+          <h3>One-on-One Mentorship</h3>
+          <p>Learn one-on-one with us, with sessions shaped around your goals, your schedule and your practice. A good fit if you want focused attention or can't make a group date.</p>
+          
+          <dl class="detail__facts"><div><dt>Format</dt><dd>One-on-one, [in person / online]</dd></div><div><dt>Length</dt><dd>[Number of sessions]</dd></div><div><dt>Tuition</dt><dd>[Price]</dd></div></dl>
+          <a class="btn" href="#schedule">See Dates</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
