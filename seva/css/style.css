@@ -1098,3 +1098,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 #articles { padding-bottom: 80px; }
 #directory { background: var(--shukra-10); padding: 80px 0 90px; }
 #directory .grad { border: 1px solid var(--brahmi-20); }
+
+/* Homepage: lotus pattern behind "Be Part of Your Client's Healing" */
+#free-class.quote-block { background: var(--tulsi) url("../images/pattern-lotus-green.jpg") center / cover no-repeat; }
+@media (max-width: 780px) { #free-class.quote-block { background-size: 1100px auto; background-repeat: repeat-y; background-position: center top; } }
