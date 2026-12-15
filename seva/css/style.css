@@ -1057,5 +1057,13 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* Academy: full-width team photo */
 .team-photo img { display: block; width: 100%; height: auto; max-height: 820px; object-fit: cover; object-position: center 15%; }
 
-/* Homepage: small founder headshot in the Academy intro */
-.school__headshot { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; margin: 26px 0 16px; }
+/* Homepage: founder frame above the testimonials */
+.founder { display: grid; grid-template-columns: 300px 1fr; gap: 52px; align-items: start; background: var(--kapha); border-radius: 10px; padding: 48px; margin-bottom: 32px; }
+.founder__photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+.founder h2 { margin: 0 0 .15em; }
+.founder h2 span { font-size: .6em; font-weight: 500; white-space: nowrap; }
+.founder__creds { margin: 0; font-weight: 700; letter-spacing: .06em; color: var(--ashwagandha); }
+.founder blockquote { margin: 1.1em 0; font-family: var(--font-head); font-style: italic; font-size: 1.25rem; line-height: 1.5; color: var(--tulsi); }
+.founder__text > p:not(.founder__creds) { margin: 0 0 1em; }
+.founder .btn { margin-top: 10px; }
+@media (max-width: 860px) { .founder { grid-template-columns: 1fr; gap: 28px; padding: 28px 24px; } .founder__photo { max-width: 220px; } }
