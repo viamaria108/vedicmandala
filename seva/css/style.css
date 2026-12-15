@@ -1053,3 +1053,6 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* Academy: subtitles above each pair of trainings */
 .details__sub { text-align: center; font-size: clamp(1.5rem, 2.6vw, 1.9rem); margin: 0 0 28px; text-wrap: balance; }
 .details__grid + .details__sub { margin-top: 72px; }
+
+/* Academy: full-width team photo */
+.team-photo img { display: block; width: 100%; height: auto; max-height: 820px; object-fit: cover; object-position: center 15%; }
