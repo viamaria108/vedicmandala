@@ -1067,3 +1067,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .founder__text > p:not(.founder__creds) { margin: 0 0 1em; }
 .founder .btn { margin-top: 10px; }
 @media (max-width: 860px) { .founder { grid-template-columns: 1fr; gap: 28px; padding: 28px 24px; } .founder__photo { max-width: 220px; } }
+
+/* About: book covers */
+.why__item.book { padding: 0; border-top: 0; overflow: hidden; }
+.book__cover { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-bottom: 1px solid var(--brahmi-20); }
+.book__text { padding: 26px 26px 30px; }
