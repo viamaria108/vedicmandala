@@ -1001,7 +1001,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .home-testimonials + .newsletter { background: var(--shukra); }
 
 /* Homepage: who it's for / what it is / what you'll get */
-.who-for { background: var(--shukra); padding: 90px 0; scroll-margin-top: 90px; }
+.who-for { background: var(--brahmi-20); padding: 90px 0; scroll-margin-top: 90px; }
 .who-for__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .who-for__block { background: var(--kapha); border-radius: 10px; padding: 40px 34px; }
 .who-for__block h2 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 .7em; }
