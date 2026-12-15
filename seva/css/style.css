@@ -1056,3 +1056,6 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 
 /* Academy: full-width team photo */
 .team-photo img { display: block; width: 100%; height: auto; max-height: 820px; object-fit: cover; object-position: center 15%; }
+
+/* Homepage: small founder headshot in the Academy intro */
+.school__headshot { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; margin: 26px 0 16px; }
