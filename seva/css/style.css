@@ -1062,7 +1062,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .founder__photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
 .founder h2 { margin: 0 0 .15em; }
 .founder h2 span { font-size: .6em; font-weight: 500; white-space: nowrap; }
-.founder__creds { margin: 0; font-weight: 700; letter-spacing: .06em; color: var(--ashwagandha); }
+.founder__creds { margin: 0; font-weight: 700; letter-spacing: .06em; color: var(--tulsi); }
 .founder blockquote { margin: 1.1em 0; font-family: var(--font-head); font-style: italic; font-size: 1.25rem; line-height: 1.5; color: var(--tulsi); }
 .founder__text > p:not(.founder__creds) { margin: 0 0 1em; }
 .founder .btn { margin-top: 10px; }
