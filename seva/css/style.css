@@ -1031,3 +1031,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .shift p { font-size: 1.15rem; max-width: 780px; margin: 0 auto; text-wrap: balance; }
 @media (max-width: 980px) { .refresh, .shift { padding: 70px 0; } .refresh__inner { grid-template-columns: 1fr; gap: 32px; } }
 @media (max-width: 680px) { .refresh__card { padding: 20px 24px; } }
+
+/* Academy: training request section and form on the lighter cream, like Training Terms */
+#host-request, #host-request .contact__card { background: var(--shukra-10); }
+#host-request .contact__card { border: 1px solid var(--brahmi); }
+#host-request { padding-top: 90px; }
