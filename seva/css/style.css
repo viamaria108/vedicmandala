@@ -1077,3 +1077,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 #host-testimonials { background: var(--shukra); color: var(--bringraj); }
 #host-testimonials h2, #host-testimonials .eyebrow, #host-testimonials a { color: var(--tulsi); opacity: 1; }
 #host-testimonials .courses__head p { color: var(--bringraj); }
+
+/* About: books and Off the Table on different colors, with less space between */
+#books { padding-bottom: 80px; }
+.about-personal { background: var(--shukra); padding: 80px 0 90px; }
