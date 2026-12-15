@@ -1055,7 +1055,8 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .details__grid + .details__sub { margin-top: 72px; }
 
 /* Academy: full-width team photo */
-.team-photo img { display: block; width: 100%; height: auto; max-height: 820px; object-fit: cover; object-position: center 15%; }
+.team-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 466; object-fit: cover; object-position: center top; }
+@media (max-width: 780px) { .team-photo img { aspect-ratio: 1140 / 500; } }
 
 /* Homepage: founder frame above the testimonials */
 .founder { display: grid; grid-template-columns: 300px 1fr; gap: 52px; align-items: start; background: var(--kapha); border-radius: 10px; padding: 48px; margin-bottom: 32px; }
