@@ -994,3 +994,6 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .about-hero__name { font-size: 1rem !important; margin: 0 0 .6em !important; color: var(--tulsi); letter-spacing: .02em; }
 .about-story__quote { font-family: var(--font-head); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--shukra); margin-top: 1.2em; }
 .product .pkg-list { margin-top: .8em; }
+
+/* Homepage: email strip sits between the free class and Wellness, so it goes cream to stay distinct */
+.quote-block + .newsletter { background: var(--shukra); }
