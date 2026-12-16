@@ -1102,3 +1102,10 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 /* Homepage: lotus pattern behind "Be Part of Your Client's Healing" */
 #free-class.quote-block { background: var(--tulsi) url("../images/pattern-lotus-green.jpg?v=2") center / cover no-repeat; }
 @media (max-width: 780px) { #free-class.quote-block { background-size: 1100px auto; background-repeat: repeat-y; background-position: center top; } }
+
+/* Academy: three video testimonials side by side */
+.host-videos__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.host-videos__item { margin: 0; min-width: 0; }
+.host-videos__item figcaption { margin-top: 14px; text-align: center; line-height: 1.5; }
+.host-videos__item figcaption strong { display: block; color: var(--tulsi); }
+@media (max-width: 900px) { .host-videos__grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
