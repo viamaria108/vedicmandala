@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261216b">
+  <link rel="stylesheet" href="css/style.css?v=20261217a">
 </head>
 <body>
 
@@ -203,7 +203,7 @@
           
           <h4>What you'll learn</h4><ul><li>The five elements and three doshas</li><li>How to find your constitution and spot imbalances</li><li>Daily and seasonal self-care routines</li><li>Herbs and oils for everyday use</li></ul>
           <dl class="detail__facts"><div><dt>Format</dt><dd>Live online cohort</dd></div><div><dt>Includes</dt><dd>Live sessions, manuals and video lessons</dd></div><div><dt>Length</dt><dd>[Number] weeks, [day and time]</dd></div><div><dt>CE hours</dt><dd>[Number] for LMTs and Ayurvedic Practitioners</dd></div><div><dt>Tuition</dt><dd>[Price]</dd></div></dl>
-          <a class="btn" href="#schedule">See Dates</a>
+          <div class="detail__actions"><a class="btn" href="#schedule">See Dates</a><button class="btn btn--outline" type="button" data-popup="manual-1" aria-haspopup="dialog">Download a Sample Manual</button></div>
         </div>
       </article>
       <article class="detail detail--card" id="level-2">
@@ -214,7 +214,7 @@
           <p>A four-day intensive retreat of hands-on practice in a small group. You'll learn each technique step by step, practice on classmates and receive the work yourself, so you know exactly how it feels for your clients.</p>
           <h4>What you'll learn</h4><ul><li>Warm oil massage</li><li>Dry brushing</li><li>Herbal bolus</li><li>Shirodhara (warm oil poured over the forehead)</li><li>Herbal steam therapy</li><li>Dough basti (warm oil held in a ring of dough)</li></ul>
           <dl class="detail__facts"><div><dt>Format</dt><dd>In-person intensive retreat, small group</dd></div><div><dt>Length</dt><dd>4 days, 32 hours</dd></div><div><dt>Prerequisite</dt><dd>Level 1</dd></div><div><dt>CE hours</dt><dd>[Number] for LMTs and Ayurvedic Practitioners</dd></div><div><dt>Tuition</dt><dd>[Price]</dd></div></dl>
-          <a class="btn" href="#schedule">See Dates</a>
+          <div class="detail__actions"><a class="btn" href="#schedule">See Dates</a><button class="btn btn--outline" type="button" data-popup="manual-2" aria-haspopup="dialog">Download a Sample Manual</button></div>
         </div>
       </article>
     </div>
@@ -641,6 +641,46 @@
   </div>
 </footer>
 
+<!-- ===== Academy: Sample manual pop-ups ===== -->
+<dialog class="popup" id="manual-1" aria-labelledby="manual-1-title">
+  <button class="popup__close" type="button" aria-label="Close">&times;</button>
+  <span class="eyebrow">Level 1 Sample Manual</span>
+  <h2 id="manual-1-title">Foundations of Ayurveda</h2>
+  <p>Tell us where to send it, and we&rsquo;ll email you a sample of the Level 1 manual.</p>
+  <!-- TODO: connect to the email list (tag: level-1-sample-manual) -->
+  <form action="#" data-list="level-1-sample-manual">
+    <div class="form-field">
+      <label for="m1-name">First name</label>
+      <input id="m1-name" name="first_name" type="text" autocomplete="given-name" required>
+    </div>
+    <div class="form-field">
+      <label for="m1-email">Email</label>
+      <input id="m1-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <button class="btn" type="submit">Send Me the Sample</button>
+    <p class="popup__note" role="status">You&rsquo;ll also join our email list. Unsubscribe anytime.</p>
+  </form>
+</dialog>
+<dialog class="popup" id="manual-2" aria-labelledby="manual-2-title">
+  <button class="popup__close" type="button" aria-label="Close">&times;</button>
+  <span class="eyebrow">Level 2 Sample Manual</span>
+  <h2 id="manual-2-title">Ayurvedic Bodywork Technician</h2>
+  <p>Tell us where to send it, and we&rsquo;ll email you a sample of the Level 2 manual.</p>
+  <!-- TODO: connect to the email list (tag: level-2-sample-manual) -->
+  <form action="#" data-list="level-2-sample-manual">
+    <div class="form-field">
+      <label for="m2-name">First name</label>
+      <input id="m2-name" name="first_name" type="text" autocomplete="given-name" required>
+    </div>
+    <div class="form-field">
+      <label for="m2-email">Email</label>
+      <input id="m2-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <button class="btn" type="submit">Send Me the Sample</button>
+    <p class="popup__note" role="status">You&rsquo;ll also join our email list. Unsubscribe anytime.</p>
+  </form>
+</dialog>
+
 <script>
   // Mobile menu and search toggles
   (function () {
@@ -655,6 +695,24 @@
     }
     toggle('nav-toggle', 'nav-menu');
     toggle('search-toggle', 'search-panel');
+  })();
+
+  // Sample manual pop-ups
+  (function () {
+    document.querySelectorAll('[data-popup]').forEach(function (btn) {
+      var popup = document.getElementById(btn.getAttribute('data-popup'));
+      btn.addEventListener('click', function () { popup.showModal(); });
+      popup.querySelector('.popup__close').addEventListener('click', function () { popup.close(); });
+      popup.addEventListener('mousedown', function (e) {
+        var r = popup.getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) popup.close();
+      });
+      // Preview only: replace this once the email list is connected
+      popup.querySelector('form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        popup.querySelector('.popup__note').textContent = 'Preview only: this form isn\u2019t connected to the email list yet.';
+      });
+    });
   })();
 </script>
 </body>
