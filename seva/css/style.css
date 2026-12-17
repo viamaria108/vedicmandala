@@ -1140,3 +1140,6 @@ body:has(.popup[open]) { overflow: hidden; }
 .popup__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .popup__actions .btn { width: auto; margin: 0; }
 @media (max-width: 480px) { .popup__head { gap: 16px; } .popup__head img { width: 84px; height: 84px; } .popup__head h2 { font-size: 1.35rem; } .popup__actions .btn { width: 100%; text-align: center; } }
+.product__foot .btn { line-height: inherit; }
+.popup__note:empty { display: none; }
+.popup--details .popup__note { text-align: left; }
