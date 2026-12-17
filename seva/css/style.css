@@ -1122,3 +1122,21 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .popup__close:hover { background: var(--brahmi-20); }
 body:has(.popup[open]) { overflow: hidden; }
 @media (max-width: 680px) { .popup { padding: 40px 24px 28px; } }
+
+/* Store: book and manual details pop-ups */
+.product__actions { display: flex; align-items: center; gap: 14px; }
+#books .product__foot { flex-wrap: wrap; gap: 10px; }
+.link-btn { padding: 8px 0; border: 0; background: none; color: var(--tulsi); font: 700 .85rem/1.65 var(--font-body); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; cursor: pointer; }
+.link-btn:hover { color: var(--aparajita-dark); }
+.popup--details { width: min(640px, calc(100vw - 32px)); }
+.popup__head { display: flex; gap: 24px; align-items: center; margin-bottom: 20px; }
+.popup__head img { width: 130px; height: 130px; object-fit: contain; border-radius: 8px; flex: none; }
+.popup__head h2 { margin-bottom: .3em; }
+.popup--details h3 { font-size: 1.15rem; margin: 0 0 .5em; }
+.popup--details ul { margin: 0 0 1em; padding-left: 1.2em; }
+.popup--details li { margin-bottom: .3em; }
+.popup--details li::marker { color: var(--ashwagandha); }
+.popup__fine { font-size: .85rem; font-style: italic; }
+.popup__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.popup__actions .btn { width: auto; margin: 0; }
+@media (max-width: 480px) { .popup__head { gap: 16px; } .popup__head img { width: 84px; height: 84px; } .popup__head h2 { font-size: 1.35rem; } .popup__actions .btn { width: 100%; text-align: center; } }
