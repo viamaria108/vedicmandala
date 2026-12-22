@@ -1147,24 +1147,21 @@ body:has(.popup[open]) { overflow: hidden; }
 .popup--details .popup__note { text-align: left; }
 
 /* ===== Homepage: wellness banner (short full-width band) ===== */
-.wellness-banner { background: var(--clay-tint); border-top: 1px solid #cdb8a3; border-bottom: 1px solid #cdb8a3; }
+.wellness-banner { background: var(--bringraj); }
 .wellness-banner .wrap { padding-top: 0; padding-bottom: 0; }
 .wellness-banner__link {
   display: flex; align-items: center; justify-content: center; gap: 18px;
   padding: 18px 0; text-decoration: none; color: var(--tulsi);
 }
 .wellness-banner__text { display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
-.wellness-banner__script { font-family: var(--font-script); font-weight: 500; font-size: 1.6rem; color: #7d5a47; line-height: 1; }  /* deeper ashwagandha so it reads on the clay band */
-.wellness-banner__title { font-family: var(--font-head); font-size: 1.35rem; font-weight: 600; color: var(--tulsi); line-height: 1; }
+.wellness-banner__script { font-family: var(--font-script); font-weight: 500; font-size: 1.6rem; color: var(--sesame); line-height: 1; }
+.wellness-banner__title { font-family: var(--font-head); font-size: 1.35rem; font-weight: 600; color: var(--shukra); line-height: 1; }
 .wellness-banner__title span { display: inline-block; transition: transform .2s; }
 .wellness-banner__link:hover .wellness-banner__title span { transform: translateX(5px); }
 .wellness-banner__link:hover .wellness-banner__title { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
-.wellness-banner__sprig { width: 64px; height: auto; }
-.wellness-banner__sprig--left { transform: scaleX(-1); }
 @media (max-width: 600px) {
   .wellness-banner__link { gap: 10px; padding: 14px 0; }
-  .wellness-banner__sprig { width: 34px; }
-  .wellness-banner__text { gap: 6px; }
+    .wellness-banner__text { gap: 6px; }
   .wellness-banner__script { font-size: 1.25rem; }
   .wellness-banner__title { font-size: 1.05rem; }
 }
