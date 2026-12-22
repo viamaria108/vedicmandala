@@ -22,7 +22,7 @@
 
   --font-head: "Lora", Georgia, serif;           /* headlines: Medium/Semibold */
   --font-body: "Nunito", Helvetica, Arial, sans-serif; /* body: Regular, buttons/labels: Bold */
-  --font-script: "Sacramento", cursive;          /* a few words at a time, always large */
+  --font-script: "Dancing Script", cursive;          /* a few words at a time, always large */
 
   --wrap: 1180px;
 }
@@ -55,11 +55,12 @@ h1 { font-size: clamp(2.3rem, 4.6vw, 3.5rem); }
 h2 { font-size: clamp(1.9rem, 3.3vw, 2.6rem); }
 h3 { font-size: 1.45rem; font-weight: 500; }
 
-/* Sacramento script accent: short phrases only, never all caps */
+/* Dancing Script accent: short phrases only, never all caps */
 .script {
   display: block;
   font-family: var(--font-script);
-  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 500;
   line-height: 1;
   color: var(--tulsi);
   margin-bottom: .15em;
