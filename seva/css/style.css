@@ -610,7 +610,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .school::before {
   content: "";
   position: absolute;
-  left: max(24px, calc((100% - var(--wrap)) / 2 - 20px));
+  left: calc(min(64vw, 820px) * -0.19);   /* leaf art starts ~22% into its square, so this tucks it just past the left edge */
   top: -60px;
   width: min(64vw, 820px);
   aspect-ratio: 1;
