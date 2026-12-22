@@ -1078,7 +1078,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 .book__text { padding: 26px 26px 30px; }
 
 /* Academy: video testimonials on light green, so they stay distinct from the dark green Host a Training section above */
-#host-testimonials { background: var(--brahmi-20); color: var(--bringraj); }
+#host-testimonials { background: var(--brahmi-20) url("../images/pattern-tulsi-light.jpg") center / cover; color: var(--bringraj); }
 #host-testimonials h2, #host-testimonials .eyebrow, #host-testimonials a { color: var(--tulsi); opacity: 1; }
 #host-testimonials .courses__head p { color: var(--bringraj); }
 
