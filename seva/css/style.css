@@ -1145,3 +1145,27 @@ body:has(.popup[open]) { overflow: hidden; }
 .product__foot .btn { line-height: inherit; }
 .popup__note:empty { display: none; }
 .popup--details .popup__note { text-align: left; }
+
+/* ===== Homepage: wellness banner ===== */
+.wellness-banner { padding: 56px 0 0; background: var(--shukra); text-align: center; }
+.wellness-banner + .school { padding-top: 80px; }
+.wellness-banner__link {
+  display: inline-flex; align-items: center; gap: 22px;
+  padding: 18px 40px; border-radius: 999px;
+  border: 1px solid #DCCAB8; background: #F7F2E8;
+  text-decoration: none; color: var(--tulsi);
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.wellness-banner__link:hover { background: #fff; border-color: var(--ashwagandha); transform: translateY(-2px); }
+.wellness-banner__text { display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+.wellness-banner__script { font-family: var(--font-script); font-weight: 500; font-size: 1.7rem; color: var(--sesame); }
+.wellness-banner__title { font-family: var(--font-head); font-size: 1.5rem; white-space: nowrap; font-weight: 600; color: var(--tulsi); }
+.wellness-banner__sprig { width: 74px; height: auto; }
+.wellness-banner__sprig--left { transform: scaleX(-1); }
+@media (max-width: 600px) {
+  .wellness-banner { padding-top: 40px; }
+  .wellness-banner__link { padding: 14px 20px; gap: 10px; }
+  .wellness-banner__sprig { width: 36px; }
+  .wellness-banner__title { font-size: 1.15rem; }
+  .wellness-banner__script { font-size: 1.35rem; }
+}
