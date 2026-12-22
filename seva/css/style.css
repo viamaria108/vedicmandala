@@ -612,7 +612,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
   top: 40px;
   width: min(36vw, 460px);
   aspect-ratio: 1;
-  background: url("../images/leaf-cream.svg") no-repeat center / contain;
+  background: url("../images/tulsi-cream.svg") no-repeat center / contain;
   pointer-events: none;
 }
 .school > .wrap { position: relative; }
