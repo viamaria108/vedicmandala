@@ -443,6 +443,7 @@ h3 { font-size: 1.45rem; font-weight: 500; }
 }
 .affiliation--logo { background: var(--kapha); padding: 10px 12px; }
 .affiliation--logo img { display: block; max-width: 100%; max-height: 52px; width: auto; height: auto; }
+.affiliation--logo img[src*="caam"] { max-height: 64px; }
 .footer__links { list-style: none; margin: 0 0 24px; padding: 0; }
 .footer__links li { margin-bottom: 6px; }
 .footer__links a { text-decoration: none; }
