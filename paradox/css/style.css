@@ -1,0 +1,112 @@
+/* Paradox Yoga demo. Values taken from the live site:
+   plum #805374, olive #757A4D, orange #D47E00, blue #1F5F87 (logo), text #372E2C
+   Headings 1 and 2: CoopForged. Heading 3: Fraunces 600. Body: Roboto. */
+@font-face{font-family:CoopForged;src:local("CoopForged"),local("Coop Forged"),url(../fonts/CoopForged.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#372E2C;font:400 17px/1.6 Roboto,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:#D47E00;text-underline-offset:3px}
+a:hover{color:#805374}
+:focus-visible{outline:3px solid #1F5F87;outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+
+/* Section > Row > Column, same nesting as Cornerstone */
+.sec{padding:64px 0;position:relative}
+.row{width:90%;max-width:1280px;margin:0 auto;display:grid;gap:36px 64px;align-items:start;position:relative}
+.r-1-1{grid-template-columns:1fr 1fr}
+.r-3-2{grid-template-columns:3fr 2fr}
+.r-2-3{grid-template-columns:2fr 3fr}
+.r-3{grid-template-columns:repeat(3,1fr)}
+.col{min-width:0;position:relative}
+.col>*:first-child{margin-top:0}.col>*:last-child{margin-bottom:0}
+.row+.row{margin-top:40px}
+
+h1,h2{font-family:CoopForged,"Architects Daughter",cursive;font-weight:500;color:#805374;line-height:1.18;letter-spacing:1px;margin:0 0 22px;text-wrap:balance}
+h1,h2{font-size:clamp(38px,4.3vw,60px)}
+h3{font:600 clamp(25px,2.4vw,33px)/1.28 Fraunces,serif;margin:0 0 12px;text-wrap:balance}
+h4{font:600 20px/1.35 Fraunces,serif;margin:0 0 6px}
+p,ul,ol{margin:0 0 18px;max-width:66ch}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+.lead{font-size:20px;line-height:1.55}
+.when{font-weight:700;margin-bottom:4px}
+
+.btn{display:inline-block;background:#757A4D;color:#fff;font:400 17px/1 Roboto,sans-serif;text-transform:uppercase;text-decoration:none;padding:16px 20px;border:0;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.28);cursor:pointer}
+.btn:hover{background:#805374;color:#fff}
+
+/* Header */
+.head{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.16);position:relative;z-index:3}
+.head .row{display:flex;justify-content:space-between;align-items:stretch;gap:24px;min-height:125px}
+.logo{align-self:center}.logo img{width:150px}
+.nav{display:flex;align-items:stretch;gap:34px}
+.nav a{font:500 20px/1 CoopForged,"Architects Daughter",cursive;text-transform:uppercase;letter-spacing:.5px;color:#805374;text-decoration:none;display:flex;align-items:center;padding-top:34px;border-top:4px solid transparent}
+.nav a:hover,.nav a[aria-current]{color:#372E2C}
+.nav a[aria-current]{border-top-color:#D47E00}
+.nav .btn{align-self:center;margin-top:30px;padding:14px 18px;border:0;color:#fff;font:400 16px/1 Roboto,sans-serif}
+.nav .btn:hover{color:#fff}
+.burger{display:none}
+
+/* Paintings */
+.banner{height:340px;background-size:cover;background-position:center}
+.hero{background-size:cover;background-position:60% center;padding:56px 0}
+.hero .row{grid-template-columns:minmax(0,590px) 1fr}
+.hero .col:first-child{background:#fff;padding:46px 44px}
+.swirl{width:40px;margin:0 auto}
+.gap{padding:0}
+
+/* Ordered steps */
+.step{border-top:4px solid #D47E00;padding-top:18px}
+.c-plum{border-top:4px solid #805374;padding-top:18px}.c-blue{border-top:4px solid #1F5F87;padding-top:18px}.c-olive{border-top:4px solid #757A4D;padding-top:18px}
+
+/* Class list */
+.classrow{border-top:1px solid #cfc8cd;padding-top:26px}
+.classrow+.classrow{margin-top:26px}
+.badges{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+
+/* Accordion */
+details{border-top:1px solid #cfc8cd;max-width:860px}details:last-of-type{border-bottom:1px solid #cfc8cd}
+summary{font:600 20px/1.35 Fraunces,serif;padding:18px 40px 18px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:8px;top:12px;font:400 30px/1.1 Roboto,sans-serif;color:#D47E00}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:6px}
+
+/* Things still needed from Erin */
+.tbc{border:2px dashed #D47E00;padding:14px 18px;max-width:66ch;margin:0 0 18px;font-size:16px}
+.tbc b{display:block}
+
+/* Form (Gravity Forms look) */
+label{display:block;text-transform:uppercase;font-size:16px;margin:0 0 8px}
+label span{color:#a35f00;font-size:13px}
+input,textarea{width:100%;font:400 16px/1.4 Roboto,sans-serif;padding:11px 12px;border:1px solid #77706f;border-radius:3px;margin-bottom:22px;color:#372E2C;background:#fff}
+textarea{min-height:150px}
+.said{margin-top:18px;font-weight:700}
+
+.foot{border-top:1px solid #d9d4d7;padding:56px 0;font-size:14.5px}
+.foot p{margin:0 0 6px}
+.brandline{display:flex;gap:14px;align-items:center;margin-bottom:10px}.brandline img{width:54px}
+.via{color:#6d6664}
+
+@media(max-width:900px){
+ .r-1-1,.r-3-2,.r-2-3,.r-3,.hero .row{grid-template-columns:1fr}
+ .sec{padding:46px 0}
+ .hero{padding:210px 0 0;background-position:62% top;background-size:auto 250px;background-repeat:no-repeat}
+ .hero .row{width:100%}.hero .col:first-child{padding:30px 5% 10px;margin:0 0 0}
+ .hero .col:empty,.hero .col+.col{display:none}
+ .banner{height:200px}
+ .head .row{min-height:104px;flex-wrap:wrap;gap:0 20px}.logo{padding:12px 0}.logo img{width:124px}
+ .burger{display:block;align-self:center;background:none;border:1px solid #805374;border-radius:4px;color:#805374;font:400 16px/1 Roboto,sans-serif;padding:13px 16px;cursor:pointer}
+ .nav{display:none;width:100%;flex-direction:column;gap:0;padding-bottom:20px}
+ .nav.open{display:flex}
+ .nav a{padding:15px 0;border-top:1px solid #e5dfe3}.nav a[aria-current]{border-top-color:#e5dfe3;text-decoration:underline;text-decoration-color:#D47E00;text-decoration-thickness:3px}
+ .nav .btn{margin-top:8px;align-self:flex-start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Build view: add #build to any page address */
+.build [data-cs]{outline:2px dashed #1F5F87;outline-offset:-2px}
+.build .row[data-cs]{outline-color:#805374}.build .col[data-cs]{outline-color:#757A4D}.build .el{outline:1px dotted #D47E00;outline-offset:3px}
+.build .sec{padding-top:84px}.build .row{padding-top:30px}.build .col{padding-top:34px!important;min-height:60px}
+.build [data-cs]::before{content:attr(data-cs);position:absolute;left:0;top:0;font:700 12px/1.3 Roboto,sans-serif;color:#fff;background:#1F5F87;padding:3px 8px;z-index:2;max-width:100%}
+.build .row[data-cs]::before{background:#805374}.build .col[data-cs]::before{background:#6a6f45}
+.build .el::before{content:attr(data-el);display:block;font:700 12px/1.3 Roboto,sans-serif;color:#8a5200;margin-bottom:4px;letter-spacing:0;text-transform:none}
